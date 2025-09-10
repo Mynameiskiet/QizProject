@@ -4,162 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Quiz App</title>
-    <!-- Import CSS Files -->
     <link rel="stylesheet" href="./assets/css/base.css">
     <link rel="stylesheet" href="./assets/css/header.css">
     <link rel="stylesheet" href="./assets/css/footer.css">
     <link rel="stylesheet" href="./assets/css/components.css">
     <link rel="stylesheet" href="./assets/css/pages/static.css">
 </head>
-<body>
-    <!-- ==================== HEADER ==================== -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="home.html" class="nav__logo">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-            </a>
-
-            <ul class="nav__menu">
-                <li><a href="home.html" class="nav__link">Home</a></li>
-                <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="contact.html" class="nav__link active">Contact</a></li>
-            </ul>
-
-            <!-- User Actions -->
-            <div class="nav__actions">
-                <div class="nav__user" id="user-view">
-                    <a href="management-users.html"><img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar"></a>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body id="contact-page">
+    <!-- HEADER PLACEHOLDER -->
+    <header class="header" id="header-placeholder"></header>
 
     <main>
         <section class="contact section">
             <div class="container">
-                <h1 class="section__title">CONTACT</h1>
+                <h1 class="section__title">CONTACT US</h1>
                 <div class="contact__container">
                     <div class="contact__form">
                         <h2 class="footer__title">Feedback</h2>
-                        <p class="contact__subtitle">Please fill out the form below to send us your feedback. We will get back to you as soon as possible.</p>
-                        <form action="#" class="contact-form">
-                            <div class="form-group">
-                                <label for="name" class="form-label">Name</label>
-                                <input type="text" id="name" class="form-input" placeholder="Enter you name">
-                            </div>
-                            <div class="form-group">
-                                <label for="email" class="form-label">Email</label>
-                                <input type="email" id="email" class="form-input" placeholder="Enter your email">
-                            </div>
-                            <div class="form-group">
-                                <label for="message" class="form-label">Message</label>
-                                <textarea id="message" class="form-textarea" placeholder="Enter you message"></textarea>
-                            </div>
+                        <p class="contact__subtitle">Please fill out the form below to send us your feedback.</p>
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group"><label for="name" class="form-label">Name</label><input type="text" id="name" name="name" class="form-input" placeholder="Enter your name" required></div>
+                            <div class="form-group"><label for="email" class="form-label">Email</label><input type="email" id="email" name="email" class="form-input" placeholder="Enter your email" required></div>
+                            <div class="form-group"><label for="message" class="form-label">Message</label><textarea id="message" name="message" class="form-textarea" placeholder="Enter your message" required></textarea></div>
                             <button type="submit" class="button button--primary">Send</button>
                         </form>
                     </div>
                     <div class="contact__info">
                         <h2 class="footer__title">Our Information</h2>
-                        <p class="contact__subtitle">We are always here to help you. You can contact us through the following ways.</p>
+                        <p class="contact__subtitle">We are always here to help you.</p>
                         <ul>
-                            <li class="contact-info__item">
-                                <div class="contact-info__icon">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#38b6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <polyline points="22,6 12,13 2,6" stroke="#38b6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                                <a href="mailto:congdinh2021@gmail.com">congdinh2021@gmail.com</a>
-                            </li>
-                            <li class="contact-info__item">
-                                <div class="contact-info__icon">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M22 16.92V19.92C22 20.52 21.39 21 20.92 21C9.11 21 1 12.89 1 1.08C1 0.61 1.48 0 2.08 0H5.08C5.68 0 6.08 0.4 6.08 1V4.5C6.08 5.1 5.68 5.5 5.08 5.5H3.5C3.5 8.58 5.92 11 9 11C12.08 11 14.5 8.58 14.5 5.5H12.92C12.32 5.5 11.92 5.1 11.92 4.5V1C11.92 0.4 12.32 0 12.92 0H15.92C16.52 0 16.92 0.4 16.92 1C16.92 12.89 8.81 21 22 16.92Z" fill="#38b6ff"/>
-                                    </svg>
-                                </div>
-                                <a href="tel:+84944551358">+84 944 551 358</a>
-                            </li>
-                            <li class="contact-info__item">
-                                <div class="contact-info__icon">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M21 10C21 17 12 23 12 23S3 17 3 10C3 5.03 7.03 1 12 1S21 5.03 21 10Z" stroke="#38b6ff" stroke-width="2"/>
-                                        <circle cx="12" cy="10" r="3" stroke="#38b6ff" stroke-width="2"/>
-                                    </svg>
-                                </div>
-                                <span>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</span>
-                            </li>
+                            <li class="contact-info__item"><div class="contact-info__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#38b6ff" stroke-width="2"/><polyline points="22,6 12,13 2,6" stroke="#38b6ff" stroke-width="2"/></svg></div><a href="mailto:congdinh2021@gmail.com">congdinh2021@gmail.com</a></li>
+                            <li class="contact-info__item"><div class="contact-info__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92V19.92C22 20.52 21.39 21 20.92 21C9.11 21 1 12.89 1 1.08C1 0.61 1.48 0 2.08 0H5.08C5.68 0 6.08 0.4 6.08 1V4.5C6.08 5.1 5.68 5.5 5.08 5.5H3.5C3.5 8.58 5.92 11 9 11C12.08 11 14.5 8.58 14.5 5.5H12.92C12.32 5.5 11.92 5.1 11.92 4.5V1C11.92 0.4 12.32 0 12.92 0H15.92C16.52 0 16.92 0.4 16.92 1C16.92 12.89 8.81 21 22 16.92Z" fill="#38b6ff"/></svg></div><a href="tel:+84944551358">+84 944 551 358</a></li>
+                            <li class="contact-info__item"><div class="contact-info__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 10C21 17 12 23 12 23S3 17 3 10C3 5.03 7.03 1 12 1S21 5.03 21 10Z" stroke="#38b6ff" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="#38b6ff" stroke-width="2"/></svg></div><span>123 Xuan Dinh, Bac Tu Liem, Ha Noi</span></li>
                         </ul>
-                        <div class="contact-info__socials" style="margin-top: 2rem;">
-                            <a href="#" style="margin-right: 1rem;">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M9 12C9 13.3807 7.88071 14.5 6.5 14.5C5.11929 14.5 4 13.3807 4 12C4 10.6193 5.11929 9.5 6.5 9.5C7.88071 9.5 9 10.6193 9 12Z" fill="#000"/>
-                                    <path d="M20 12C20 13.3807 18.8807 14.5 17.5 14.5C16.1193 14.5 15 13.3807 15 12C15 10.6193 16.1193 9.5 17.5 9.5C18.8807 9.5 20 10.6193 20 12Z" fill="#000"/>
-                                    <path d="M14.5 6C14.5 7.38071 13.3807 8.5 12 8.5C10.6193 8.5 9.5 7.38071 9.5 6C9.5 4.61929 10.6193 3.5 12 3.5C13.3807 3.5 14.5 4.61929 14.5 6Z" fill="#000"/>
-                                </svg>
-                            </a>
-                            <a href="#" style="margin-right: 1rem;">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24V15.564H7.078V12.073H10.125V9.413C10.125 6.388 11.917 4.716 14.658 4.716C15.97 4.716 17.344 4.953 17.344 4.953V7.928H15.83C14.34 7.928 13.875 8.84 13.875 9.775V12.073H17.203L16.671 15.564H13.875V24C19.612 23.094 24 18.1 24 12.073Z" fill="#1877F2"/>
-                                </svg>
-                            </a>
-                            <a href="#" style="margin-right: 1rem;">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M23.498 6.186C23.498 6.186 23.272 4.544 22.564 3.836C21.676 2.776 20.676 2.772 20.222 2.716C16.896 2.5 12.006 2.5 12.006 2.5H11.994C11.994 2.5 7.104 2.5 3.778 2.716C3.324 2.772 2.324 2.776 1.436 3.836C0.728 4.544 0.502 6.186 0.502 6.186S0.25 8.108 0.25 10.03V11.97C0.25 13.892 0.502 15.814 0.502 15.814S0.728 17.456 1.436 18.164C2.324 19.224 3.518 19.192 4.028 19.292C5.75 19.472 12 19.5 12 19.5S16.896 19.494 20.222 19.284C20.676 19.228 21.676 19.224 22.564 18.164C23.272 17.456 23.498 15.814 23.498 15.814S23.75 13.892 23.75 11.97V10.03C23.75 8.108 23.498 6.186 23.498 6.186ZM9.75 15.02V8.98L15.996 12L9.75 15.02Z" fill="#FF0000"/>
-                                </svg>
-                            </a>
-                            <a href="#">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M20.447 20.452H16.893V14.883C16.893 13.555 16.866 11.846 15.041 11.846C13.188 11.846 12.905 13.291 12.905 14.785V20.452H9.351V9H12.765V10.561H12.811C13.288 9.661 14.448 8.711 16.181 8.711C19.782 8.711 20.448 11.081 20.448 14.166V20.452H20.447ZM5.337 7.433C4.193 7.433 3.274 6.507 3.274 5.366C3.274 4.225 4.194 3.299 5.337 3.299C6.477 3.299 7.401 4.225 7.401 5.366C7.401 6.507 6.476 7.433 5.337 7.433ZM7.119 20.452H3.555V9H7.119V20.452ZM22.225 0H1.771C0.792 0 0 0.774 0 1.729V22.271C0 23.227 0.792 24 1.771 24H22.222C23.2 24 24 23.227 24 22.271V1.729C24 0.774 23.2 0 22.222 0H22.225Z" fill="#0A66C2"/>
-                                </svg>
-                            </a>
-                        </div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-        <div class="footer__container container">
-            <div class="footer__content">
-                <div class="footer__brand">
-                    <a href="home.html" class="nav__logo footer__title">
-                        <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-                    </a>
-                    <p class="footer__description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                    </p>
-                </div>
-                <div class="footer__menu">
-                    <h3 class="footer__title">Menu</h3>
-                    <ul>
-                        <li><a href="home.html" class="footer__link">Home</a></li>
-                        <li><a href="quizzes.html" class="footer__link">Quizzes</a></li>
-                        <li><a href="about.html" class="footer__link">About</a></li>
-                        <li><a href="contact.html" class="footer__link">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer__contact">
-                    <h3 class="footer__title">Contact</h3>
-                    <ul>
-                        <li class="footer__contact-item">
-                            <a href="mailto:congdinh2021@gmail.com">congdinh2021@gmail.com</a>
-                        </li>
-                        <li class="footer__contact-item">
-                            <a href="tel:+84944551358">+84 944 551 358</a>
-                        </li>
-                        <li class="footer__contact-item">
-                            <span>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer__copy">
-                &copy; May 2024 - ReactJS 19
-            </div>
-        </div>
-    </footer>
+    <!-- FOOTER PLACEHOLDER -->
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="./assets/js/main.js"></script>
 </body>
 </html>

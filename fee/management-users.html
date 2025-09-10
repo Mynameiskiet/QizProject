@@ -14,85 +14,17 @@
     <link rel="stylesheet" href="./assets/css/components.css">
     <link rel="stylesheet" href="./assets/css/pages/admin.css">
 </head>
-<body class="page-admin">
+<body id="management-users-page" class="page-admin">
     <!-- ==================== HEADER ==================== -->
-    <!-- Added role="banner" and improved accessibility -->
-    <header class="header" role="banner">
-        <nav class="nav container" role="navigation" aria-label="Main navigation">
-            <a href="home.html" class="nav__logo" aria-label="Quiz App Home">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo" width="32" height="32"> Quizzes
-            </a>
-            <ul class="nav__menu" role="menubar">
-                <li role="none"><a href="home.html" class="nav__link" role="menuitem">Home</a></li>
-                <li role="none"><a href="quizzes.html" class="nav__link" role="menuitem">Quizzes</a></li>
-                <li role="none"><a href="management-users.html" class="nav__link active" role="menuitem" aria-current="page">Management</a></li>
-                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
-                <li role="none"><a href="contact.html" class="nav__link" role="menuitem">Contact</a></li>
-            </ul>
-            <div class="nav__actions">
-                <!-- Added proper ARIA labels for user menu -->
-                <div class="nav__user" id="user-view" role="button" aria-haspopup="true" aria-expanded="false" tabindex="0">
-                    <img src="./assets/images/avatar.png" alt="User avatar for Cong Dinh" class="nav__user-avatar" width="40" height="40">
-                    <div class="profile-menu" role="menu" aria-label="User profile menu">
-                        <ul>
-                            <li class="profile-menu__user-info" role="none"><strong>Cong Dinh</strong></li>
-                            <li role="none"><a href="#" role="menuitem">Change Password</a></li>
-                            <li role="none"><a href="#" role="menuitem">Logout</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+  <header class="header"></header>
 
     <div class="admin-layout">
         <!-- ==================== SIDEBAR ==================== -->
-        <!-- Added proper semantic aside with navigation role -->
-        <aside class="admin-sidebar" role="complementary" aria-label="Admin navigation">
-            <h2 class="admin-sidebar__title">Menu</h2>
-            <nav role="navigation" aria-label="Admin menu">
-                <ul class="admin-sidebar__menu" role="menubar">
-                    <li role="none">
-                        <a href="management-quizzes.html" class="admin-sidebar__link" role="menuitem" aria-label="Quiz Management">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                            <span>Quiz Management</span>
-                        </a>
-                    </li>
-                    <li role="none">
-                        <a href="management-questions.html" class="admin-sidebar__link" role="menuitem" aria-label="Question Management">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                            <span>Question Management</span>
-                        </a>
-                    </li>
-                    <li role="none">
-                        <a href="management-users.html" class="admin-sidebar__link active" role="menuitem" aria-current="page" aria-label="User Management - Current page">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
-                            </svg>
-                            <span>User Management</span>
-                        </a>
-                    </li>
-                    <li role="none">
-                        <a href="management-roles.html" class="admin-sidebar__link" role="menuitem" aria-label="Role Management">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                            </svg>
-                            <span>Role Management</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-        </aside>
+       <aside class="admin-sidebar"></aside>
 
         <!-- ==================== MAIN CONTENT ==================== -->
-        <!-- Added proper main landmark with aria-label -->
         <main class="admin-content" role="main" aria-label="User management content">
             <!-- Search Form -->
-            <!-- Added proper form semantics and fieldset -->
             <section class="admin-card" aria-labelledby="search-heading">
                 <div class="admin-card__header">
                     <h1 class="admin-card__title" id="search-heading">User Management</h1>
@@ -143,7 +75,6 @@
             </section>
 
             <!-- User List -->
-            <!-- Added proper table semantics and accessibility -->
             <section class="admin-card" aria-labelledby="user-list-heading">
                 <div class="admin-card__header">
                     <h2 class="admin-card__title" id="user-list-heading">User List</h2>
@@ -360,39 +291,7 @@
     
     <!-- ==================== FOOTER ==================== -->
     <!-- Added proper footer semantics -->
-    <footer class="footer" role="contentinfo">
-        <div class="footer__container container">
-            <div class="footer__content">
-                <div class="footer__brand">
-                    <div class="footer__logo">
-                        <img src="./assets/images/logo.png" alt="Quizzes Logo">
-                        <span>Quizzes</span>
-                    </div>
-                    <p class="footer__description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                    </p>
-                </div>
-                <div class="footer__menu">
-                    <h3>Menu</h3>
-                    <ul>
-                        <li><a href="home.html">Home</a></li>
-                        <li><a href="quizzes.html">Quizzes</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer__contact">
-                    <h3>Contact</h3>
-                    <p>congdinh2021@gmail.com</p>
-                    <p>+84 944 551 356</p>
-                    <p>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</p>
-                </div>
-            </div>
-            <div class="footer__copy">
-                &copy; May 2024 - ReactJS 19
-            </div>
-        </div>
-    </footer>
-    <script src="./assets/js/script.js"></script>
+    <footer class="footer"></footer>
+    <script src="./assets/js/main.js"></script>
 </body>
 </html>

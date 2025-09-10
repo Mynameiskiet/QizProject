@@ -4,57 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quizzes - Quiz App</title>
-    <!-- Import CSS Files -->
     <link rel="stylesheet" href="./assets/css/base.css">
     <link rel="stylesheet" href="./assets/css/header.css">
     <link rel="stylesheet" href="./assets/css/footer.css">
     <link rel="stylesheet" href="./assets/css/components.css">
     <link rel="stylesheet" href="./assets/css/pages/static.css">
 </head>
-<body class="page-quizzes">
-    <!-- ==================== HEADER ==================== -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="home.html" class="nav__logo">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-            </a>
-
-            <ul class="nav__menu">
-                <li><a href="home.html" class="nav__link">Home</a></li>
-                <li><a href="quizzes.html" class="nav__link active">Quizzes</a></li>
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="contact.html" class="nav__link">Contact</a></li>
-            </ul>
-
-            <!-- Khu vực này sẽ thay đổi dựa trên trạng thái đăng nhập -->
-            <div class="nav__actions">
-                <!-- Dành cho khách (chưa đăng nhập) -->
-                <div class="nav__auth" id="guest-view">
-                    <a href="login.html" class="nav__link">Login</a>
-                    <a href="register.html" class="button button--secondary">Register</a>
-                </div>
-
-                <!-- Dành cho người dùng đã đăng nhập -->
-                <div class="nav__user" id="user-view" style="display: none;">
-                    <a href="management-users.html">
-                        <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
-                    </a>
-                    <div class="profile-menu">
-                        <ul>
-                            <li class="profile-menu__user-info">
-                                <strong>Cong Dinh</strong>
-                            </li>
-                            <li><a href="#">Change Password</a></li>
-                            <li><a href="#">Logout</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body id="quizzes-page" class="page-quizzes">
+    <!-- HEADER PLACEHOLDER -->
+    <header class="header" id="header-placeholder"></header>
 
     <main>
-        <!-- ==================== TAKE A QUIZ ==================== -->
         <section class="take-quiz">
             <div class="container">
                 <h1 class="take-quiz__title">Take a Quiz</h1>
@@ -64,104 +24,21 @@
                 </form>
             </div>
         </section>
-
-        <!-- ==================== QUIZZES LIST ==================== -->
         <section class="section" id="quizzes">
             <div class="container">
-                <h2 class="section__title">QUIZZES</h2>
+                <h2 class="section__title">ALL QUIZZES</h2>
                 <div class="quiz__list">
-                    <!-- Quiz Item 1 -->
-                    <div class="quiz__item">
-                        <div class="quiz__image">
-                            <img src="./assets/images/quiz-1.png" alt="Capitals of Country">
-                        </div>
-                        <div class="quiz__content">
-                            <div class="quiz__info">
-                                <h3 class="quiz__title">Capitals of Country</h3>
-                                <span class="quiz__duration">15m</span>
-                            </div>
-                            <p class="quiz__description">Test your knowledge of country capitals</p>
-                            <a href="#" class="button button--primary quiz__button">Start</a>
-                        </div>
-                    </div>
-                    <!-- Quiz Item 2 -->
-                    <div class="quiz__item">
-                        <div class="quiz__image">
-                            <img src="./assets/images/quiz-2.png" alt="General Knowledge">
-                        </div>
-                        <div class="quiz__content">
-                            <div class="quiz__info">
-                                <h3 class="quiz__title">General Knowledge</h3>
-                                <span class="quiz__duration">15m</span>
-                            </div>
-                            <p class="quiz__description">A quiz to test your general knowledge</p>
-                            <a href="#" class="button button--primary quiz__button">Start</a>
-                        </div>
-                    </div>
-                    <!-- Quiz Item 3 -->
-                    <div class="quiz__item">
-                        <div class="quiz__image">
-                            <img src="./assets/images/quiz-3.png" alt="World Geography">
-                        </div>
-                        <div class="quiz__content">
-                            <div class="quiz__info">
-                                <h3 class="quiz__title">World Geography</h3>
-                                <span class="quiz__duration">15m</span>
-                            </div>
-                            <p class="quiz__description">How well do you know the world map?</p>
-                            <a href="#" class="button button--primary quiz__button">Start</a>
-                        </div>
-                    </div>
+                    <div class="quiz__item"><div class="quiz__image"><img src="./assets/images/quiz-1.png" alt="Capitals of Country"></div><div class="quiz__content"><div class="quiz__info"><h3 class="quiz__title">Capitals of Country</h3><span class="quiz__duration">15m</span></div><p class="quiz__description">Test your knowledge of country capitals</p><a href="#" class="button button--primary quiz__button">Start</a></div></div>
+                    <div class="quiz__item"><div class="quiz__image"><img src="./assets/images/quiz-2.png" alt="General Knowledge"></div><div class="quiz__content"><div class="quiz__info"><h3 class="quiz__title">General Knowledge</h3><span class="quiz__duration">15m</span></div><p class="quiz__description">A quiz to test your general knowledge</p><a href="#" class="button button--primary quiz__button">Start</a></div></div>
+                    <div class="quiz__item"><div class="quiz__image"><img src="./assets/images/quiz-3.png" alt="World Geography"></div><div class="quiz__content"><div class="quiz__info"><h3 class="quiz__title">World Geography</h3><span class="quiz__duration">15m</span></div><p class="quiz__description">How well do you know the world map?</p><a href="#" class="button button--primary quiz__button">Start</a></div></div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-         <div class="footer__container container">
-            <div class="footer__content">
-                <div class="footer__brand">
-                    <a href="home.html" class="nav__logo footer__title">
-                        <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-                    </a>
-                    <p class="footer__description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                    </p>
-                </div>
-                <div class="footer__menu">
-                    <h3 class="footer__title">Menu</h3>
-                    <ul>
-                        <li><a href="home.html" class="footer__link">Home</a></li>
-                        <li><a href="quizzes.html" class="footer__link">Quizzes</a></li>
-                        <li><a href="about.html" class="footer__link">About</a></li>
-                        <li><a href="contact.html" class="footer__link">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer__contact">
-                    <h3 class="footer__title">Contact</h3>
-                    <ul>
-                        <li class="footer__contact-item">
-                            <!-- SVG ICON HERE -->
-                            <a href="mailto:congdinh2021@gmail.com">congdinh2021@gmail.com</a>
-                        </li>
-                        <li class="footer__contact-item">
-                             <!-- SVG ICON HERE -->
-                            <a href="tel:+84944551358">+84 944 551 358</a>
-                        </li>
-                        <li class="footer__contact-item">
-                             <!-- SVG ICON HERE -->
-                            <span>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer__copy">
-                &copy; May 2024 - ReactJS 19
-            </div>
-        </div>
-    </footer>
-    <script src="./assets/js/script.js"></script>
+    <!-- FOOTER PLACEHOLDER -->
+    <footer class="footer" id="footer-placeholder"></footer>
+    
+    <script src="./assets/js/main.js"></script>
 </body>
 </html>
-
