@@ -1,0 +1,237 @@
+/* Styles for Home, Quizzes, About, Contact pages */
+
+/* Ensure body has enough height for footer */
+body {
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 300px; /* Match footer height */
+}
+
+/* ==================== INTRO / HERO ==================== */
+.intro {
+  background-color: var(--bg-light-gray);
+}
+
+.intro__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: calc(100vh - var(--header-height));
+  min-height: 600px;
+}
+
+.intro__content {
+  max-width: 600px;
+}
+
+.intro__title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.intro__description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: var(--text-color-light);
+}
+
+.intro__image img {
+  max-width: 500px;
+}
+
+/* ==================== QUIZ LIST ==================== */
+.quiz__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.quiz__item {
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--white-color);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.quiz__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.quiz__image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.quiz__content {
+  padding: 1.5rem;
+}
+
+.quiz__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.quiz__title {
+  font-size: 1.25rem;
+}
+
+.quiz__duration {
+  font-weight: 500;
+  color: var(--text-color-light);
+}
+
+.quiz__description {
+  margin-bottom: 1.5rem;
+  color: var(--text-color-light);
+}
+
+.quiz__button {
+  width: 100%;
+}
+
+/* ==================== TAKE A QUIZ PAGE ==================== */
+.take-quiz {
+  padding-top: calc(var(--header-height) + 2rem);
+}
+.take-quiz__title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.take-quiz__form {
+  display: flex;
+  max-width: 700px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+.take-quiz__input {
+  flex: 1;
+  border: none;
+  padding: 12px 16px;
+  font-size: 1rem;
+  outline: none;
+}
+.take-quiz__button {
+  border-radius: 0;
+}
+/* Remove gray background on quizzes page */
+.page-quizzes #quizzes {
+  background-color: transparent;
+}
+
+/* ==================== ABOUT PAGE ==================== */
+.about__intro {
+  background-color: var(--bg-light-gray);
+  padding: 6rem 0;
+  margin-top: var(--header-height);
+}
+.about__intro-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+.team__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.team__member {
+  text-align: center;
+  border: 1px solid var(--border-color-light);
+  border-radius: 16px;
+  padding: 2rem;
+  background: var(--white-color);
+}
+.team__avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+.team__name {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+.team__role {
+  color: var(--text-color-light);
+}
+
+/* ==================== CONTACT PAGE ==================== */
+.contact {
+  padding-top: calc(var(--header-height) + 4rem);
+}
+.contact__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+.contact__subtitle {
+  font-size: 1.1rem;
+  color: var(--text-color-light);
+  margin-bottom: 2rem;
+}
+.contact-form .form-group {
+  margin-bottom: 1.5rem;
+}
+.contact-form .form-input {
+  height: 48px;
+}
+.contact-form .form-textarea {
+  height: 150px;
+  resize: vertical;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+.contact-info__item {
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.contact-info__icon {
+  flex-shrink: 0;
+}
+
+/* Enhanced social media icons styling */
+.contact-info__socials {
+  display: flex;
+  gap: 1rem;
+}
+.contact-info__socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+}
+.contact-info__socials a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(56, 182, 255, 0.3);
+}
+
+/* Added footer contact item styling with icons */
+.footer__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer__contact-item svg {
+  flex-shrink: 0;
+}

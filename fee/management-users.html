@@ -2,32 +2,42 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>User Management - Quiz App</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Added meta description and keywords for SEO -->
+    <meta name="description" content="User management system for Quiz App - manage users, roles, and permissions">
+    <meta name="keywords" content="user management, quiz app, admin panel">
+    <!-- Import CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/admin.css">
 </head>
 <body class="page-admin">
     <!-- ==================== HEADER ==================== -->
-    <header>
-        <nav class="nav container">
-            <a href="home.html" class="nav__logo">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
+    <!-- Added role="banner" and improved accessibility -->
+    <header class="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <a href="home.html" class="nav__logo" aria-label="Quiz App Home">
+                <img src="./assets/images/logo.png" alt="Quiz App Logo" width="32" height="32"> Quizzes
             </a>
-            <ul class="nav__menu">
-                <li><a href="home.html" class="nav__link">Home</a></li>
-                <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
-                <li><a href="management-users.html" class="nav__link active">Management</a></li>
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="contact.html" class="nav__link">Contact</a></li>
+            <ul class="nav__menu" role="menubar">
+                <li role="none"><a href="home.html" class="nav__link" role="menuitem">Home</a></li>
+                <li role="none"><a href="quizzes.html" class="nav__link" role="menuitem">Quizzes</a></li>
+                <li role="none"><a href="management-users.html" class="nav__link active" role="menuitem" aria-current="page">Management</a></li>
+                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+                <li role="none"><a href="contact.html" class="nav__link" role="menuitem">Contact</a></li>
             </ul>
             <div class="nav__actions">
-                <div class="nav__user" id="user-view">
-                    <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
-                    <div class="profile-menu">
+                <!-- Added proper ARIA labels for user menu -->
+                <div class="nav__user" id="user-view" role="button" aria-haspopup="true" aria-expanded="false" tabindex="0">
+                    <img src="./assets/images/avatar.png" alt="User avatar for Cong Dinh" class="nav__user-avatar" width="40" height="40">
+                    <div class="profile-menu" role="menu" aria-label="User profile menu">
                         <ul>
-                            <li class="profile-menu__user-info"><strong>Cong Dinh</strong></li>
-                            <li><a href="#">Change Password</a></li>
-                            <li><a href="#">Logout</a></li>
+                            <li class="profile-menu__user-info" role="none"><strong>Cong Dinh</strong></li>
+                            <li role="none"><a href="#" role="menuitem">Change Password</a></li>
+                            <li role="none"><a href="#" role="menuitem">Logout</a></li>
                         </ul>
                     </div>
                 </div>
@@ -37,263 +47,345 @@
 
     <div class="admin-layout">
         <!-- ==================== SIDEBAR ==================== -->
-        <aside class="admin-sidebar">
+        <!-- Added proper semantic aside with navigation role -->
+        <aside class="admin-sidebar" role="complementary" aria-label="Admin navigation">
             <h2 class="admin-sidebar__title">Menu</h2>
-            <ul class="admin-sidebar__menu">
-                <li>
-                    <a href="#" class="admin-sidebar__link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        <span>Quiz Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="admin-sidebar__link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-                        <span>Question Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-users.html" class="admin-sidebar__link active">
-                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                        <span>User Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="admin-sidebar__link">
-                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                        <span>Role Management</span>
-                    </a>
-                </li>
-            </ul>
+            <nav role="navigation" aria-label="Admin menu">
+                <ul class="admin-sidebar__menu" role="menubar">
+                    <li role="none">
+                        <a href="management-quizzes.html" class="admin-sidebar__link" role="menuitem" aria-label="Quiz Management">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>Quiz Management</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="management-questions.html" class="admin-sidebar__link" role="menuitem" aria-label="Question Management">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>Question Management</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="management-users.html" class="admin-sidebar__link active" role="menuitem" aria-current="page" aria-label="User Management - Current page">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
+                            </svg>
+                            <span>User Management</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="management-roles.html" class="admin-sidebar__link" role="menuitem" aria-label="Role Management">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span>Role Management</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
         </aside>
 
         <!-- ==================== MAIN CONTENT ==================== -->
-        <main class="admin-content">
-            <h1 class="admin-content__title">User Management</h1>
-
+        <!-- Added proper main landmark with aria-label -->
+        <main class="admin-content" role="main" aria-label="User management content">
             <!-- Search Form -->
-            <div class="admin-card">
-                <form action="#" class="admin-form">
-                    <div class="admin-form__row">
-                        <div class="form-group">
-                            <label for="search-name" class="form-label">Name</label>
-                            <input type="text" id="search-name" class="form-input" placeholder="Enter username to search">
-                        </div>
-                        <div class="form-group">
-                            <label for="search-status" class="form-label">Status</label>
-                            <div class="form-checkbox">
-                                <input type="checkbox" id="search-status">
-                                <label for="search-status">Active</label>
+            <!-- Added proper form semantics and fieldset -->
+            <section class="admin-card" aria-labelledby="search-heading">
+                <div class="admin-card__header">
+                    <h1 class="admin-card__title" id="search-heading">User Management</h1>
+                </div>
+                <form action="#" class="admin-form" role="search" aria-label="Search users">
+                    <fieldset class="admin-form__fieldset">
+                        <legend class="sr-only">Search filters</legend>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="search-name" class="form-label">Name</label>
+                                <input type="text" id="search-name" name="search-name" class="form-input" placeholder="Enter username to search" aria-describedby="search-name-help">
+                                <small id="search-name-help" class="sr-only">Search by username or full name</small>
+                            </div>
+                            <div class="form-group">
+                                <fieldset class="form-fieldset">
+                                    <legend class="form-label">Status</legend>
+                                    <div class="form-checkbox">
+                                        <input type="checkbox" id="search-status" name="search-status" value="active">
+                                        <label for="search-status">Active</label>
+                                    </div>
+                                </fieldset>
                             </div>
                         </div>
-                    </div>
-                    <div class="admin-form__actions">
-                        <button type="reset" class="button">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.3"/></svg>
-                            Clear
-                        </button>
-                        <button type="submit" class="button button--primary">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                            Search
-                        </button>
-                    </div>
+                        <div class="admin-form__actions">
+                            <button type="button" class="button button--primary" aria-label="Create new user">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 3.75C12 2.92031 11.3297 2.25 10.5 2.25C9.67031 2.25 9 2.92031 9 3.75L9 10.5L2.25 10.5C1.42031 10.5 0.75 11.1703 0.75 12C0.75 12.8297 1.42031 13.5 2.25 13.5L9 13.5L9 20.25C9 21.0797 9.67031 21.75 10.5 21.75C11.3297 21.75 12 21.0797 12 20.25L12 13.5L18.75 13.5C19.5797 13.5 20.25 12.8297 20.25 12C20.25 11.1703 19.5797 10.5 18.75 10.5L12 10.5L12 3.75Z"/>
+                                </svg>
+                                Create
+                            </button>
+                            <div class="admin-form__actions-group">
+                                <button type="reset" class="button" aria-label="Clear search filters">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M4 12a8 8 0 018-8V2.5L14.5 5 12 7.5V6a6 6 0 100 12 6 6 0 006-6h2a8 8 0 01-16 0z"/>
+                                    </svg>
+                                    Clear
+                                </button>
+                                <button type="submit" class="button button--primary" aria-label="Search users">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                    </svg>
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                    </fieldset>
                 </form>
-            </div>
+            </section>
 
             <!-- User List -->
-            <div class="admin-card">
+            <!-- Added proper table semantics and accessibility -->
+            <section class="admin-card" aria-labelledby="user-list-heading">
                 <div class="admin-card__header">
-                    <h2 class="admin-card__title">User List</h2>
-                    <button class="button button--primary">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                        Create
-                    </button>
+                    <h2 class="admin-card__title" id="user-list-heading">User List</h2>
                 </div>
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>First Name</th>
-                            <th>Last Name</th>
-                            <th>Email</th>
-                            <th>User Name</th>
-                            <th>Phone Number</th>
-                            <th>Status</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Dữ liệu mẫu -->
-                        <tr>
-                            <td>Admin</td>
-                            <td>User</td>
-                            <td>admin@domain.com</td>
-                            <td>admin</td>
-                            <td>+84987654321</td>
-                            <td><span class="status status--active">Yes</span></td>
-                            <td>
-                                <div class="admin-table__actions">
-                                    <button class="icon-button"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></button>
-                                    <button class="icon-button icon-button--danger"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
-                                </div>
-                            </td>
-                        </tr>
-                        <!-- Các dòng khác tương tự -->
-                        <tr>
-                            <td>Editor</td>
-                            <td>User</td>
-                            <td>editor@domain.com</td>
-                            <td>editor</td>
-                            <td>+84987654321</td>
-                            <td><span class="status status--active">Yes</span></td>
-                            <td>
-                                <div class="admin-table__actions">
-                                    <button class="icon-button"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></button>
-                                    <button class="icon-button icon-button--danger"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
-                                </div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>Cong</td>
-                            <td>Dinh</td>
-                            <td>congdinh@domain.com</td>
-                            <td>congdinh</td>
-                            <td>+84987654321</td>
-                            <td><span class="status status--active">Yes</span></td>
-                            <td>
-                                <div class="admin-table__actions">
-                                    <button class="icon-button"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></button>
-                                    <button class="icon-button icon-button--danger"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
-                                </div>
-                            </td>
-                        </tr>
-                         <tr>
-                            <td>Van</td>
-                            <td>Nguyen</td>
-                            <td>vannguyen@domain.com</td>
-                            <td>vannguyen</td>
-                            <td>+84987654321</td>
-                            <td><span class="status status--inactive">No</span></td>
-                             <td>
-                                <div class="admin-table__actions">
-                                    <button class="icon-button"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></button>
-                                    <button class="icon-button icon-button--danger"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
-                                </div>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-                <!-- Pagination -->
-                <div class="pagination">
-                    <span>1-10 of 32</span>
-                    <div class="pagination__controls">
-                        <button class="icon-button" disabled>&lt;</button>
-                        <button class="icon-button">&gt;</button>
+                <div class="table-container" role="region" aria-labelledby="user-list-heading" tabindex="0">
+                    <table class="admin-table" role="table" aria-label="Users data table">
+                        <thead>
+                            <tr role="row">
+                                <th role="columnheader" scope="col" aria-sort="none">First Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Last Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Email</th>
+                                <th role="columnheader" scope="col" aria-sort="none">User Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Phone Number</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Status</th>
+                                <th role="columnheader" scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr role="row">
+                                <td role="gridcell">Admin</td>
+                                <td role="gridcell">User</td>
+                                <td role="gridcell">admin@domain.com</td>
+                                <td role="gridcell">admin</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit admin user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete admin user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Editor</td>
+                                <td role="gridcell">User</td>
+                                <td role="gridcell">editor@domain.com</td>
+                                <td role="gridcell">editor</td>
+                                <td role="gridcell">+84987654322</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit editor user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete editor user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Cong</td>
+                                <td role="gridcell">Dinh</td>
+                                <td role="gridcell">congdinh@domain.com</td>
+                                <td role="gridcell">congdinh</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit Cong Dinh user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete Cong Dinh user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Van</td>
+                                <td role="gridcell">Nguyen</td>
+                                <td role="gridcell">vannguyen@domain.com</td>
+                                <td role="gridcell">vannguyen</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit Van Nguyen user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete Van Nguyen user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Improved pagination with proper ARIA labels -->
+                <nav class="pagination" role="navigation" aria-label="Users table pagination">
+                    <div class="pagination__info">
+                        <label for="items-per-page">Items per page:</label>
+                        <select id="items-per-page" class="form-select" aria-label="Select items per page">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                            <option value="50">50</option>
+                        </select>
                     </div>
-                </div>
-            </div>
+                    <span class="pagination__status" aria-live="polite">1-10 of 32</span>
+                    <div class="pagination__controls" role="group" aria-label="Pagination controls">
+                        <button class="icon-button" disabled aria-label="Go to first page" title="First page">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M11 17l-5-5 5-5v10z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button" aria-label="Go to page 1" aria-current="page">1</button>
+                        <button class="icon-button" aria-label="Go to page 2">2</button>
+                        <button class="icon-button" aria-label="Go to page 3">3</button>
+                        <button class="icon-button" aria-label="Go to next page" title="Next page">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M13 7l5 5-5 5V7z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </nav>
+            </section>
 
             <!-- Add User Form -->
-             <div class="admin-card">
+            <!-- Enhanced form with proper validation attributes and accessibility -->
+            <section class="admin-card" aria-labelledby="add-user-heading">
                 <div class="admin-card__header">
-                    <h2 class="admin-card__title">Add User</h2>
+                    <h2 class="admin-card__title" id="add-user-heading">Add User</h2>
                 </div>
-                <form action="#" class="admin-form">
-                    <div class="admin-form__row">
-                         <div class="form-group">
-                            <label for="add-firstname" class="form-label">First Name</label>
-                            <input type="text" id="add-firstname" class="form-input" placeholder="Enter your first name">
+                <form action="#" method="post" class="admin-form" novalidate aria-labelledby="add-user-heading">
+                    <fieldset class="admin-form__fieldset">
+                        <legend class="sr-only">User information</legend>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-firstname" class="form-label">First Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-firstname" name="firstname" class="form-input" placeholder="Enter your first name" required aria-describedby="firstname-error" autocomplete="given-name">
+                                <div id="firstname-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-lastname" class="form-label">Last Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-lastname" name="lastname" class="form-input" placeholder="Enter your last name" required aria-describedby="lastname-error" autocomplete="family-name">
+                                <div id="lastname-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-email" class="form-label">Email <span class="required" aria-label="required">*</span></label>
+                                <input type="email" id="add-email" name="email" class="form-input" placeholder="Enter your email" required aria-describedby="email-error" autocomplete="email">
+                                <div id="email-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-username" class="form-label">User Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-username" name="username" class="form-input" placeholder="Enter your user name" required aria-describedby="username-error" autocomplete="username">
+                                <div id="username-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-password" class="form-label">Password <span class="required" aria-label="required">*</span></label>
+                                <input type="password" id="add-password" name="password" class="form-input" placeholder="Enter your password" required aria-describedby="password-error" autocomplete="new-password" minlength="8">
+                                <div id="password-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-confirm-password" class="form-label">Confirm Password <span class="required" aria-label="required">*</span></label>
+                                <input type="password" id="add-confirm-password" name="confirm-password" class="form-input" placeholder="Confirm your password" required aria-describedby="confirm-password-error" autocomplete="new-password">
+                                <div id="confirm-password-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-dob" class="form-label">Date of Birth</label>
+                                <input type="date" id="add-dob" name="dob" class="form-input" aria-describedby="dob-error" autocomplete="bday">
+                                <div id="dob-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="add-phone" name="phone" class="form-input" placeholder="Enter your phone number" aria-describedby="phone-error" autocomplete="tel">
+                                <div id="phone-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
                         </div>
                         <div class="form-group">
-                            <label for="add-lastname" class="form-label">Last Name</label>
-                            <input type="text" id="add-lastname" class="form-input" placeholder="Enter your last name">
+                            <fieldset class="form-fieldset">
+                                <legend class="form-label">Status</legend>
+                                <div class="form-checkbox">
+                                    <input type="checkbox" id="add-status" name="status" value="active" checked>
+                                    <label for="add-status">Active</label>
+                                </div>
+                            </fieldset>
                         </div>
-                    </div>
-                     <div class="admin-form__row">
-                         <div class="form-group">
-                            <label for="add-email" class="form-label">Email</label>
-                            <input type="email" id="add-email" class="form-input" placeholder="Enter your email">
+                        <div class="admin-form__actions admin-form__actions--end">
+                            <button type="reset" class="button" aria-label="Cancel and clear form">Cancel</button>
+                            <button type="submit" class="button button--primary" aria-label="Save new user">Save</button>
                         </div>
-                        <div class="form-group">
-                            <label for="add-username" class="form-label">User Name</label>
-                            <input type="text" id="add-username" class="form-input" placeholder="Enter your user name">
-                        </div>
-                    </div>
-                     <div class="admin-form__row">
-                         <div class="form-group">
-                            <label for="add-password" class="form-label">Password</label>
-                            <input type="password" id="add-password" class="form-input" placeholder="Enter your password">
-                        </div>
-                        <div class="form-group">
-                            <label for="add-confirm-password" class="form-label">Confirm Password</label>
-                            <input type="password" id="add-confirm-password" class="form-input" placeholder="Confirm Password">
-                        </div>
-                    </div>
-                      <div class="admin-form__row">
-                         <div class="form-group">
-                            <label for="add-dob" class="form-label">Date of Birth</label>
-                            <input type="date" id="add-dob" class="form-input">
-                        </div>
-                        <div class="form-group">
-                            <label for="add-phone" class="form-label">Phone Number</label>
-                            <input type="tel" id="add-phone" class="form-input" placeholder="Enter your phone number">
-                        </div>
-                    </div>
-                     <div class="form-group">
-                        <label for="add-status" class="form-label">Status</label>
-                        <div class="form-checkbox">
-                            <input type="checkbox" id="add-status" checked>
-                            <label for="add-status">Active</label>
-                        </div>
-                    </div>
-                    <div class="admin-form__actions justify-end">
-                        <button type="reset" class="button">Cancel</button>
-                        <button type="submit" class="button button--primary">Save</button>
-                    </div>
+                    </fieldset>
                 </form>
-            </div>
-
-            <!-- Footer placeholder -->
-            <div class="admin-footer-placeholder"></div>
+            </section>
         </main>
     </div>
     
     <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-         <div class="footer__container container">
+    <!-- Added proper footer semantics -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer__container container">
             <div class="footer__content">
                 <div class="footer__brand">
-                    <a href="home.html" class="nav__logo">
-                        <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-                    </a>
+                    <div class="footer__logo">
+                        <img src="./assets/images/logo.png" alt="Quizzes Logo">
+                        <span>Quizzes</span>
+                    </div>
                     <p class="footer__description">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                     </p>
                 </div>
                 <div class="footer__menu">
-                    <h3 class="footer__title">Menu</h3>
+                    <h3>Menu</h3>
                     <ul>
-                        <li><a href="home.html" class="footer__link">Home</a></li>
-                        <li><a href="quizzes.html" class="footer__link">Quizzes</a></li>
-                        <li><a href="about.html" class="footer__link">About</a></li>
-                        <li><a href="contact.html" class="footer__link">Contact</a></li>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer__contact">
-                    <h3 class="footer__title">Contact</h3>
-                    <ul>
-                        <li class="footer__contact-item">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                            <span>congdinh2021@gmail.com</span>
-                        </li>
-                        <li class="footer__contact-item">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            <span>+84 944 551 368</span>
-                        </li>
-                        <li class="footer__contact-item">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                            <span>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</span>
-                        </li>
-                    </ul>
+                    <h3>Contact</h3>
+                    <p>congdinh2021@gmail.com</p>
+                    <p>+84 944 551 356</p>
+                    <p>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</p>
                 </div>
             </div>
             <div class="footer__copy">

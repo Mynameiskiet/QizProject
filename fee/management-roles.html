@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role Management - Quiz App</title>
+    <!-- Import CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/admin.css">
+</head>
+<body class="page-admin">
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+         <nav class="nav container">
+            <a href="home.html" class="nav__logo">
+                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
+            </a>
+            <ul class="nav__menu">
+                <li><a href="home.html" class="nav__link">Home</a></li>
+                <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
+                <li><a href="management-users.html" class="nav__link active">Management</a></li>
+                <li><a href="about.html" class="nav__link">About</a></li>
+                <li><a href="contact.html" class="nav__link">Contact</a></li>
+            </ul>
+            <div class="nav__actions">
+                <div class="nav__user" id="user-view">
+                    <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="admin-layout">
+        <!-- ==================== SIDEBAR ==================== -->
+        <aside class="admin-sidebar">
+            <h2 class="admin-sidebar__title">Menu</h2>
+            <ul class="admin-sidebar__menu">
+                <li>
+                    <a href="management-quizzes.html" class="admin-sidebar__link">
+                        <!-- SVG ICON HERE -->
+                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                            <path d="M40 48C26.7 48 16 58.7 16 72v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V72c0-13.3-10.7-24-24-24H40zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zM16 232v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V232c0-13.3-10.7-24-24-24H40c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V392c0-13.3-10.7-24-24-24H40z"/>
+                        </svg>
+                        <span>Quiz Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="management-questions.html" class="admin-sidebar__link">
+                        <!-- SVG ICON HERE -->
+                        <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
+                            <path d="M80 160c0-35.3 28.7-64 64-64h32c35.3 0 64 28.7 64 64v3.6c0 21.8-11.1 42.1-29.4 53.8l-42.2 27.1c-25.2 16.2-40.4 44.1-40.4 74V320c0 17.7 14.3 32 32 32s32-14.3 32-32v-1.4c0-8.2 4.2-15.8 11-20.2l42.2-27.1c36.6-23.6 58.8-64.1 58.8-107.7V160c0-70.7-57.3-128-128-128H144C73.3 32 16 89.3 16 160c0 17.7 14.3 32 32 32s32-14.3 32-32zm80 320a40 40 0 1 0 0-80 40 40 0 1 0 0 80z"/>
+                        </svg>
+                        <span>Question Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="management-users.html" class="admin-sidebar__link">
+                        <!-- SVG ICON HERE -->
+                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                            <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/>
+                        </svg>
+                        <span>User Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="management-roles.html" class="admin-sidebar__link active">
+                        <!-- SVG ICON HERE -->
+                        <svg width="16" height="16" viewBox="0 0 640 512" fill="currentColor">
+                            <path d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 0 128 96 96 0 1 1 0-128z"/>
+                        </svg>
+                        <span>Role Management</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- ==================== MAIN CONTENT ==================== -->
+        <main class="admin-content">
+            <!-- Search Form -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h1 class="admin-card__title">Role Management</h1>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="search-name" class="form-label">Name</label>
+                            <input type="text" id="search-name" class="form-input" placeholder="Enter role name to search">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Status</label>
+                             <div class="form-checkbox">
+                                <input type="checkbox" id="search-status">
+                                <label for="search-status">Active</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="admin-form__actions">
+                        <button type="button" class="button button--primary">
+                            <!-- SVG ICON HERE -->
+                            <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/>
+                            </svg>
+                            Create
+                        </button>
+                        <div style="display: flex; gap: 1rem;">
+                             <button type="reset" class="button">
+                                <!-- SVG ICON HERE -->
+                                <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                    <path d="M125.7 160H176c17.7 0 32 14.3 32 32s-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32s32 14.3 32 32v51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"/>
+                                </svg>
+                                Clear
+                            </button>
+                            <button type="submit" class="button button--primary">
+                                <!-- SVG ICON HERE -->
+                                <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                    <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
+                                </svg>
+                                Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Role List -->
+            <div class="admin-card">
+                 <div class="admin-card__header">
+                    <h2 class="admin-card__title">Role List</h2>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Sample Row -->
+                        <tr>
+                            <td>Admin</td>
+                            <td>Full Access</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td>Editor</td>
+                            <td>Editable</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td>User</td>
+                            <td>Customer</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <!-- SVG ICON HERE -->
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="pagination">
+                     <select class="form-select" style="width: 150px;">
+                        <option value="10">10</option>
+                    </select>
+                    <span>1-10 of 32</span>
+                    <div class="pagination__controls">
+                        <!-- SVG ICON HERE -->
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
+                                <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/>
+                            </svg>
+                        </button>
+                        <button class="pagination__number active">1</button>
+                        <button class="pagination__number">2</button>
+                        <button class="pagination__number">3</button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
+                                <path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Role Form -->
+             <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Add Role</h2>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="add-rolename" class="form-label">Name</label>
+                            <input type="text" id="add-rolename" class="form-input" placeholder="Enter role name">
+                        </div>
+                        <div class="form-group">
+                            <label for="add-description" class="form-label">Description</label>
+                            <input type="text" id="add-description" class="form-input" placeholder="Enter description">
+                        </div>
+                    </div>
+                     <div class="form-group">
+                        <label class="form-label">Status</label>
+                         <div class="form-checkbox">
+                            <input type="checkbox" id="add-status">
+                            <label for="add-status">Active</label>
+                        </div>
+                    </div>
+                    <div class="admin-form__actions justify-end">
+                        <button type="reset" class="button">
+                            <!-- SVG ICON HERE -->
+                            <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                <path d="M125.7 160H176c17.7 0 32 14.3 32 32s-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32s32 14.3 32 32v51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"/>
+                            </svg>
+                            Cancel
+                        </button>
+                        <button type="submit" class="button button--primary">
+                            <!-- SVG ICON HERE -->
+                            <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V173.3c0-17-6.7-33.3-18.7-45.3L352 50.7C340 38.7 323.7 32 306.7 32H64zm0 96c0-17.7 14.3-32 32-32H288c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V128zM224 288a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/>
+                            </svg>
+                            Save
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__copy">
+                &copy; May 2024 - ReactJS 19
+            </div>
+        </div>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
