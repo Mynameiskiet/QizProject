@@ -121,7 +121,6 @@ document.addEventListener('DOMContentLoaded', () => {
         },
 
         loadLayout: async function() {
-            // SỬA LỖI: Cập nhật selectors để khớp với cấu trúc HTML hiện có
             const placeholders = {
                 header: document.querySelector('.header'), // Tìm bằng class '.header'
                 footer: document.querySelector('.footer'), // Tìm bằng class '.footer'
