@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Quiz App</title>
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/auth.css">
+</head>
+<body id="login-page">
+    <div class="auth-layout">
+        <div class="auth-background">
+            <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M200 50C250 50 290 90 290 140C290 170 275 195 250 210L240 220V250H160V210C160 190 170 175 190 165C210 155 220 150 220 140C220 125 210 115 200 115C190 115 180 125 180 140H100C100 90 140 50 200 50ZM160 290H240V350H160V290Z" fill="white" fill-opacity="0.3"/>
+            </svg>
+        </div>
+        
+        <div class="auth-box">
+            <h1 class="auth-box__title">Login</h1>
+            <form id="login-form" class="auth-form" novalidate>
+                <div class="form-group">
+                    <label for="username" class="form-label">Username</label>
+                    <input type="text" id="username" name="username" class="form-input" placeholder="Enter your username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" id="password" name="password" class="form-input" placeholder="Enter your password" required>
+                </div>
+                <div class="auth-form__options">
+                    <a href="#">Forgot password?</a>
+                </div>
+                <div class="auth-form__buttons">
+                    <a href="home.html" class="button button--secondary">Back to Home</a>
+                    <button type="submit" class="button button--primary">Login</button>
+                </div>
+            </form>
+            <div class="auth-form__extra-links">
+                <p>Forgot password? <a href="#"></a></p>
+                <p>Don't have an account? <a href="register.html">Register</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
+
