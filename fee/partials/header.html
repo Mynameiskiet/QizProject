@@ -1,0 +1,35 @@
+<nav class="nav container">
+    <a href="home.html" class="nav__logo">
+        <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
+    </a>
+
+    <ul class="nav__menu">
+        <li><a href="home.html" class="nav__link">Home</a></li>
+        <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+
+    <div class="nav__actions">
+        <!-- For guests (not logged in) -->
+        <div class="nav__auth" id="guest-view">
+            <a href="login.html" class="nav__link">Login</a>
+            <a href="register.html" class="button button--secondary">Register</a>
+        </div>
+
+        <!-- For logged-in users -->
+        <div class="nav__user" id="user-view" style="display: none;">
+            <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
+            <div class="profile-menu">
+                <ul>
+                    <li class="profile-menu__user-info">
+                        <strong id="profile-username"></strong>
+                    </li>
+                    <li><a href="management-users.html">Management</a></li>
+                    <li><a href="#" id="logout-btn">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+
