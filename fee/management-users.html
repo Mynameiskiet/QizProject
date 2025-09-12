@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management - Quiz App</title>
+    <!-- Added meta description and keywords for SEO -->
+    <meta name="description" content="User management system for Quiz App - manage users, roles, and permissions">
+    <meta name="keywords" content="user management, quiz app, admin panel">
+    <!-- Import CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/admin.css">
+</head>
+<body id="management-users-page" class="page-admin">
+    <!-- ==================== HEADER ==================== -->
+  <header class="header"></header>
+
+    <div class="admin-layout">
+        <!-- ==================== SIDEBAR ==================== -->
+       <aside class="admin-sidebar"></aside>
+
+        <!-- ==================== MAIN CONTENT ==================== -->
+        <main class="admin-content" role="main" aria-label="User management content">
+            <!-- Search Form -->
+            <section class="admin-card" aria-labelledby="search-heading">
+                <div class="admin-card__header">
+                    <h1 class="admin-card__title" id="search-heading">User Management</h1>
+                </div>
+                <form action="#" class="admin-form" role="search" aria-label="Search users">
+                    <fieldset class="admin-form__fieldset">
+                        <legend class="sr-only">Search filters</legend>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="search-name" class="form-label">Name</label>
+                                <input type="text" id="search-name" name="search-name" class="form-input" placeholder="Enter username to search" aria-describedby="search-name-help">
+                                <small id="search-name-help" class="sr-only">Search by username or full name</small>
+                            </div>
+                            <div class="form-group">
+                                <fieldset class="form-fieldset">
+                                    <legend class="form-label">Status</legend>
+                                    <div class="form-checkbox">
+                                        <input type="checkbox" id="search-status" name="search-status" value="active">
+                                        <label for="search-status">Active</label>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </div>
+                        <div class="admin-form__actions">
+                            <button type="button" class="button button--primary" aria-label="Create new user">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 3.75C12 2.92031 11.3297 2.25 10.5 2.25C9.67031 2.25 9 2.92031 9 3.75L9 10.5L2.25 10.5C1.42031 10.5 0.75 11.1703 0.75 12C0.75 12.8297 1.42031 13.5 2.25 13.5L9 13.5L9 20.25C9 21.0797 9.67031 21.75 10.5 21.75C11.3297 21.75 12 21.0797 12 20.25L12 13.5L18.75 13.5C19.5797 13.5 20.25 12.8297 20.25 12C20.25 11.1703 19.5797 10.5 18.75 10.5L12 10.5L12 3.75Z"/>
+                                </svg>
+                                Create
+                            </button>
+                            <div class="admin-form__actions-group">
+                                <button type="reset" class="button" aria-label="Clear search filters">
+                                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none">
+	<rect id="rotate-left-solid" width="24.000000" height="24.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<path id="path" d="M2.27344 10.5L1.875 10.5C1.25156 10.5 0.75 9.99841 0.75 9.37497L0.75 3.37497C0.75 2.92028 1.02187 2.50778 1.44375 2.33434C1.86563 2.16091 2.34844 2.25466 2.67188 2.57809L4.62187 4.52809C8.72812 0.473407 15.3422 0.48747 19.425 4.57497C23.5266 8.67653 23.5266 15.3234 19.425 19.425C15.3234 23.5265 8.67656 23.5265 4.575 19.425C3.98906 18.839 3.98906 17.8875 4.575 17.3015C5.16094 16.7156 6.1125 16.7156 6.69844 17.3015C9.62813 20.2312 14.3766 20.2312 17.3062 17.3015C20.2359 14.3718 20.2359 9.62341 17.3062 6.69372C14.3906 3.77809 9.67969 3.76403 6.74531 6.64684L8.67188 8.57809C8.99531 8.90153 9.08906 9.38434 8.91562 9.80622C8.74219 10.2281 8.32969 10.5 7.875 10.5L2.27344 10.5Z" fill="rgb(0,0,0)" fill-rule="nonzero" />
+</svg>
+
+                                    Clear
+                                </button>
+                                <button type="submit" class="button button--primary" aria-label="Search users">
+                                    <svg viewBox="0 0 23.8892 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="23.889160" height="24.000000" fill="none" customFrame="#000000">
+	<path id="path" d="M19.4109 9.74857C19.4109 11.8998 18.7156 13.887 17.5444 15.4993L23.4517 21.4375C24.035 22.0233 24.035 22.9748 23.4517 23.5606C22.8684 24.1465 21.9212 24.1465 21.338 23.5606L15.4307 17.6224C13.8256 18.8035 11.8472 19.4971 9.70544 19.4971C4.34412 19.4971 0 15.1337 0 9.74857C0 4.36342 4.34412 0 9.70544 0C15.0668 0 19.4109 4.36342 19.4109 9.74857ZM9.70544 16.4976C9.9255 16.4976 10.145 16.4868 10.364 16.4651C10.583 16.4434 10.8004 16.411 11.0163 16.3679C11.2321 16.3248 11.4453 16.2711 11.6559 16.207C11.8665 16.1428 12.0734 16.0684 12.2767 15.9838C12.4801 15.8993 12.6787 15.8049 12.8728 15.7007C13.0669 15.5965 13.2554 15.483 13.4384 15.3602C13.6214 15.2374 13.7979 15.1059 13.968 14.9656C14.1381 14.8254 14.301 14.6771 14.4566 14.5208C14.6122 14.3645 14.7598 14.201 14.8994 14.0301C15.039 13.8592 15.1699 13.6819 15.2922 13.4981C15.4145 13.3143 15.5275 13.125 15.6312 12.93C15.7349 12.7351 15.8289 12.5355 15.9131 12.3313C15.9973 12.1271 16.0714 11.9192 16.1353 11.7077C16.1991 11.4962 16.2525 11.282 16.2955 11.0652C16.3384 10.8484 16.3707 10.6301 16.3922 10.4101C16.4138 10.1901 16.4246 9.96961 16.4246 9.74857C16.4246 9.52753 16.4138 9.30703 16.3922 9.08705C16.3707 8.86708 16.3384 8.6487 16.2955 8.43191C16.2525 8.21511 16.1991 8.00096 16.1353 7.78944C16.0714 7.57792 15.9973 7.37005 15.9131 7.16584C15.8289 6.96163 15.7349 6.76205 15.6312 6.56711C15.5275 6.37217 15.4145 6.18281 15.2922 5.99902C15.1699 5.81524 15.039 5.63791 14.8994 5.46704C14.7598 5.29618 14.6122 5.1326 14.4566 4.9763C14.301 4.82 14.1381 4.67174 13.968 4.53152C13.7979 4.39129 13.6214 4.25978 13.4384 4.13697C13.2554 4.01417 13.0669 3.90067 12.8728 3.79648C12.6787 3.69228 12.4801 3.59789 12.2767 3.5133C12.0734 3.42871 11.8665 3.35434 11.6559 3.29017C11.4453 3.22601 11.2321 3.17236 11.0163 3.12924C10.8004 3.08612 10.583 3.05373 10.364 3.03206C10.145 3.01039 9.9255 2.99956 9.70544 2.99956C9.48538 2.99956 9.26585 3.01039 9.04685 3.03206C8.82784 3.05373 8.61043 3.08612 8.3946 3.12924C8.17876 3.17236 7.96556 3.22601 7.75497 3.29017C7.54439 3.35434 7.33744 3.42871 7.13413 3.5133C6.93082 3.59789 6.73213 3.69228 6.53805 3.79648C6.34398 3.90067 6.15545 4.01417 5.97248 4.13697C5.7895 4.25978 5.61296 4.39129 5.44285 4.53152C5.27275 4.67174 5.10989 4.82 4.95428 4.9763C4.79868 5.1326 4.65107 5.29618 4.51147 5.46704C4.37186 5.63791 4.24093 5.81524 4.11867 5.99902C3.99641 6.18281 3.88341 6.37217 3.77968 6.56711C3.67594 6.76205 3.58197 6.96163 3.49775 7.16584C3.41354 7.37005 3.33949 7.57792 3.27561 7.78944C3.21173 8.00096 3.15833 8.21511 3.11539 8.43191C3.07246 8.6487 3.04021 8.86708 3.01864 9.08705C2.99707 9.30703 2.98629 9.52753 2.98629 9.74857C2.98629 9.96961 2.99707 10.1901 3.01864 10.4101C3.04021 10.6301 3.07246 10.8484 3.11539 11.0652C3.15833 11.282 3.21173 11.4962 3.27561 11.7077C3.33949 11.9192 3.41354 12.1271 3.49775 12.3313C3.58197 12.5355 3.67594 12.7351 3.77968 12.93C3.88341 13.125 3.99641 13.3143 4.11867 13.4981C4.24093 13.6819 4.37186 13.8592 4.51147 14.0301C4.65107 14.201 4.79868 14.3645 4.95428 14.5208C5.10989 14.6771 5.27275 14.8254 5.44285 14.9656C5.61296 15.1059 5.7895 15.2374 5.97248 15.3602C6.15545 15.483 6.34398 15.5965 6.53805 15.7007C6.73213 15.8049 6.93082 15.8993 7.13413 15.9838C7.33744 16.0684 7.54439 16.1428 7.75497 16.207C7.96556 16.2711 8.17876 16.3248 8.3946 16.3679C8.61043 16.411 8.82784 16.4434 9.04685 16.4651C9.26585 16.4868 9.48538 16.4976 9.70544 16.4976Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+</svg>
+
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+
+            <!-- User List -->
+            <section class="admin-card" aria-labelledby="user-list-heading">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title" id="user-list-heading">User List</h2>
+                </div>
+                <div class="table-container" role="region" aria-labelledby="user-list-heading" tabindex="0">
+                    <table class="admin-table" role="table" aria-label="Users data table">
+                        <thead>
+                            <tr role="row">
+                                <th role="columnheader" scope="col" aria-sort="none">First Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Last Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Email</th>
+                                <th role="columnheader" scope="col" aria-sort="none">User Name</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Phone Number</th>
+                                <th role="columnheader" scope="col" aria-sort="none">Status</th>
+                                <th role="columnheader" scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr role="row">
+                                <td role="gridcell">Admin</td>
+                                <td role="gridcell">User</td>
+                                <td role="gridcell">admin@domain.com</td>
+                                <td role="gridcell">admin</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit admin user" title="Edit user">
+                                           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none">
+	<rect id="pen-to-square-solid.svg" width="24.000000" height="24.000000" x="0.000000" y="0.000000" />
+	<path id="path" d="M22.1063 1.01718C21.0797 -0.00938725 19.4203 -0.00938725 18.3938 1.01718L16.9828 2.42343L21.5719 7.01249L22.9828 5.60155C24.0094 4.57499 24.0094 2.91561 22.9828 1.88905L22.1063 1.01718ZM8.08125 11.3297C7.79531 11.6156 7.575 11.9672 7.44844 12.3562L6.06094 16.5187C5.925 16.9219 6.03281 17.3672 6.33281 17.6719C6.63281 17.9766 7.07812 18.0797 7.48594 17.9437L11.6484 16.5562C12.0328 16.4297 12.3844 16.2094 12.675 15.9234L20.5172 8.07655L15.9234 3.4828L8.08125 11.3297ZM4.5 2.99999C2.01562 2.99999 0 5.01561 0 7.49999L0 19.5C0 21.9844 2.01562 24 4.5 24L16.5 24C18.9844 24 21 21.9844 21 19.5L21 15C21 14.1703 20.3297 13.5 19.5 13.5C18.6703 13.5 18 14.1703 18 15L18 19.5C18 20.3297 17.3297 21 16.5 21L4.5 21C3.67031 21 3 20.3297 3 19.5L3 7.49999C3 6.6703 3.67031 5.99999 4.5 5.99999L9 5.99999C9.82969 5.99999 10.5 5.32968 10.5 4.49999C10.5 3.6703 9.82969 2.99999 9 2.99999L4.5 2.99999Z" fill="rgb(56,182,255)" fill-rule="nonzero" />
+</svg>
+
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete admin user" title="Delete user">
+                                           <svg viewBox="0 0 21 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="21.000000" height="24.000000" fill="none" customFrame="#000000">
+	<path id="path" d="M7.99219 2.41875L7.10156 3.75L13.8984 3.75L13.0078 2.41875C12.9375 2.31562 12.8203 2.25 12.6937 2.25L8.30156 2.25C8.175 2.25 8.0625 2.31094 7.99219 2.41875ZM14.8828 1.17187L16.6031 3.75L17.25 3.75L19.5 3.75L19.875 3.75C20.4984 3.75 21 4.25156 21 4.875C21 5.49844 20.4984 6 19.875 6L19.5 6L19.5 20.25C19.5 22.3219 17.8219 24 15.75 24L5.25 24C3.17813 24 1.5 22.3219 1.5 20.25L1.5 6L1.125 6C0.501562 6 0 5.49844 0 4.875C0 4.25156 0.501562 3.75 1.125 3.75L1.5 3.75L3.75 3.75L4.39688 3.75L6.11719 1.16719C6.60469 0.440625 7.425 0 8.30156 0L12.6937 0C13.5703 0 14.3906 0.440625 14.8781 1.16719L14.8828 1.17187ZM3.75 6L3.75 20.25C3.75 21.0797 4.42031 21.75 5.25 21.75L15.75 21.75C16.5797 21.75 17.25 21.0797 17.25 20.25L17.25 6L3.75 6ZM7.5 9L7.5 18.75C7.5 19.1625 7.1625 19.5 6.75 19.5C6.3375 19.5 6 19.1625 6 18.75L6 9C6 8.5875 6.3375 8.25 6.75 8.25C7.1625 8.25 7.5 8.5875 7.5 9ZM11.25 9L11.25 18.75C11.25 19.1625 10.9125 19.5 10.5 19.5C10.0875 19.5 9.75 19.1625 9.75 18.75L9.75 9C9.75 8.5875 10.0875 8.25 10.5 8.25C10.9125 8.25 11.25 8.5875 11.25 9ZM15 9L15 18.75C15 19.1625 14.6625 19.5 14.25 19.5C13.8375 19.5 13.5 19.1625 13.5 18.75L13.5 9C13.5 8.5875 13.8375 8.25 14.25 8.25C14.6625 8.25 15 8.5875 15 9Z" fill="rgb(255,0,0)" fill-rule="nonzero" />
+</svg>
+
+
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Editor</td>
+                                <td role="gridcell">User</td>
+                                <td role="gridcell">editor@domain.com</td>
+                                <td role="gridcell">editor</td>
+                                <td role="gridcell">+84987654322</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit editor user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete editor user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Cong</td>
+                                <td role="gridcell">Dinh</td>
+                                <td role="gridcell">congdinh@domain.com</td>
+                                <td role="gridcell">congdinh</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit Cong Dinh user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete Cong Dinh user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr role="row">
+                                <td role="gridcell">Van</td>
+                                <td role="gridcell">Nguyen</td>
+                                <td role="gridcell">vannguyen@domain.com</td>
+                                <td role="gridcell">vannguyen</td>
+                                <td role="gridcell">+84987654321</td>
+                                <td role="gridcell"><span class="status status--active" aria-label="Active status">Yes</span></td>
+                                <td role="gridcell">
+                                    <div class="admin-table__actions" role="group" aria-label="User actions">
+                                        <button class="icon-button" aria-label="Edit Van Nguyen user" title="Edit user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-button icon-button--danger" aria-label="Delete Van Nguyen user" title="Delete user">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                 <div class="pagination">
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <span>Items per page:</span>
+                        <select class="form-select" style="width: 80px;">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+                    
+                     <div class="pagination__controls">
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6 1.41-1.41z"/>
+                                <path d="M6 6h2v12H6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">1</button>
+                        <button class="icon-button">2</button>
+                        <button class="icon-button">3</button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6-1.41 1.41z"/>
+                                <path d="M16 6v12h2V6h-2z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <span>1-10 of 32</span>
+                </div>
+            </section>
+
+            <!-- Add User Form -->
+            <!-- Enhanced form with proper validation attributes and accessibility -->
+            <section class="admin-card" aria-labelledby="add-user-heading">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title" id="add-user-heading">Add User</h2>
+                </div>
+                <form action="#" method="post" class="admin-form" novalidate aria-labelledby="add-user-heading">
+                    <fieldset class="admin-form__fieldset">
+                        <legend class="sr-only">User information</legend>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-firstname" class="form-label">First Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-firstname" name="firstname" class="form-input" placeholder="Enter your first name" required aria-describedby="firstname-error" autocomplete="given-name">
+                                <div id="firstname-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-lastname" class="form-label">Last Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-lastname" name="lastname" class="form-input" placeholder="Enter your last name" required aria-describedby="lastname-error" autocomplete="family-name">
+                                <div id="lastname-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-email" class="form-label">Email <span class="required" aria-label="required">*</span></label>
+                                <input type="email" id="add-email" name="email" class="form-input" placeholder="Enter your email" required aria-describedby="email-error" autocomplete="email">
+                                <div id="email-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-username" class="form-label">User Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="add-username" name="username" class="form-input" placeholder="Enter your user name" required aria-describedby="username-error" autocomplete="username">
+                                <div id="username-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-password" class="form-label">Password <span class="required" aria-label="required">*</span></label>
+                                <input type="password" id="add-password" name="password" class="form-input" placeholder="Enter your password" required aria-describedby="password-error" autocomplete="new-password" minlength="8">
+                                <div id="password-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-confirm-password" class="form-label">Confirm Password <span class="required" aria-label="required">*</span></label>
+                                <input type="password" id="add-confirm-password" name="confirm-password" class="form-input" placeholder="Confirm your password" required aria-describedby="confirm-password-error" autocomplete="new-password">
+                                <div id="confirm-password-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="admin-form__row">
+                            <div class="form-group">
+                                <label for="add-dob" class="form-label">Date of Birth</label>
+                                <input type="date" id="add-dob" name="dob" class="form-input" aria-describedby="dob-error" autocomplete="bday">
+                                <div id="dob-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="add-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="add-phone" name="phone" class="form-input" placeholder="Enter your phone number" aria-describedby="phone-error" autocomplete="tel">
+                                <div id="phone-error" class="form-error" role="alert" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <fieldset class="form-fieldset">
+                                <legend class="form-label">Status</legend>
+                                <div class="form-checkbox">
+                                    <input type="checkbox" id="add-status" name="status" value="active" checked>
+                                    <label for="add-status">Active</label>
+                                </div>
+                            </fieldset>
+                        </div>
+                        <div class="admin-form__actions admin-form__actions--end">
+                            <button type="reset" class="button" aria-label="Cancel and clear form">Cancel</button>
+                            <button type="submit" class="button button--primary" aria-label="Save new user">Save</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+    </div>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <!-- Added proper footer semantics -->
+    <footer class="footer"></footer>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>

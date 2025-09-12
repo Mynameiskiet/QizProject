@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question Management - Quiz App</title>
+    <!-- Import CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/admin.css">
+</head>
+<body class="page-admin">
+    <!-- Header -->
+   <header class="header"></header>
+
+    <div class="admin-layout">
+        <!-- Sidebar -->
+          <aside class="admin-sidebar"></aside>
+
+        <!-- Main Content -->
+        <main class="admin-content">
+             <!-- Search Form -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h1 class="admin-card__title">Question Management</h1>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="search-name" class="form-label">Name</label>
+                            <input type="text" id="search-name" class="form-input" placeholder="Enter question content to search">
+                        </div>
+                         <div class="form-group">
+                            <label for="search-type" class="form-label">Type</label>
+                            <select id="search-type" class="form-select">
+                                <option value="">Select item</option>
+                                <option value="mc">Multiple Choice</option>
+                                <option value="sc">Single Choice</option>
+                            </select>
+                        </div>
+                    </div>
+                     <div class="form-group">
+                        <label class="form-label">Status</label>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="search-status">
+                            <label for="search-status">Active</label>
+                        </div>
+                    </div>
+                    <div class="admin-form__actions">
+                         <button type="button" class="button button--primary">
+                            <!-- Added plus icon for create button -->
+                            <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/>
+                            </svg>
+                            Create
+                        </button>
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="reset" class="button">
+                                <!-- Added rotate icon for clear button -->
+                                <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                    <path d="M125.7 160H176c17.7 0 32 14.3 32 32s-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32s32 14.3 32 32v51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"/>
+                                </svg>
+                                Clear
+                            </button>
+                            <button type="submit" class="button button--primary">
+                                <!-- Added search icon for search button -->
+                                <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                    <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
+                                </svg>
+                                Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Question List -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Question List</h2>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Content</th>
+                            <th>Type</th>
+                            <th>Answers</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Added more sample questions to match design -->
+                        <tr>
+                            <td>Who is the inventor of the airplane?</td>
+                            <td>MultipleChoice</td>
+                            <td>4</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <!-- Added edit icon -->
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <!-- Added delete icon -->
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Who is the inventor of the World Wide Web?</td>
+                            <td>MultipleChoice</td>
+                            <td>4</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Where is Viet Nam?</td>
+                            <td>MultipleChoice</td>
+                            <td>4</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="table-row--alt">
+                            <td>What is the capital of France?</td>
+                            <td>SingleChoice</td>
+                            <td>4</td>
+                            <td><span class="status status--inactive">cell</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                 <div class="pagination">
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <span>Items per page:</span>
+                        <select class="form-select" style="width: 80px;">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+                    
+                     <div class="pagination__controls">
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6 1.41-1.41z"/>
+                                <path d="M6 6h2v12H6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">1</button>
+                        <button class="icon-button">2</button>
+                        <button class="icon-button">3</button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6-1.41 1.41z"/>
+                                <path d="M16 6v12h2V6h-2z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <span>1-10 of 32</span>
+                </div>
+            </div>
+
+             <!-- Add Question Form -->
+             <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Add Question</h2>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="add-content" class="form-label">Content</label>
+                            <input type="text" id="add-content" class="form-input" placeholder="Enter question content">
+                        </div>
+                         <div class="form-group">
+                            <label for="add-type" class="form-label">Question Type</label>
+                            <select id="add-type" class="form-select">
+                                <option value="">Select Question Type</option>
+                                <option value="mc">Multiple Choice</option>
+                                <option value="sc">Single Choice</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Status</label>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="add-status">
+                            <label for="add-status">Active</label>
+                        </div>
+                    </div>
+                     <div class="admin-form__actions justify-end">
+                        <button type="reset" class="button">
+                            <!-- Added cancel icon -->
+                            <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                <path d="M125.7 160H176c17.7 0 32 14.3 32 32s-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32s32 14.3 32 32v51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"/>
+                            </svg>
+                            Cancel
+                        </button>
+                        <button type="submit" class="button button--primary">
+                            <!-- Added save icon -->
+                            <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-32s-14.3-32-32-32V96c0-35.3-28.7-64-64-64H64zm0 96c0-17.7 14.3-32 32-32H288c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V128zM224 288a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/>
+                            </svg>
+                            Save
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Added Show Answers button and Answer List section -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Show Answers</h2>
+                    <button type="button" class="button button--primary">
+                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                            <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/>
+                        </svg>
+                        Show Answers
+                    </button>
+                </div>
+                
+                <div class="admin-card__header">
+                    <h3 class="admin-card__title">Answer List</h3>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Content</th>
+                            <th>Is Correct</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Wright brothers</td>
+                            <td><span class="status status--active">True</span></td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Alexander Graham Bell</td>
+                            <td><span class="status status--inactive">False</span></td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Albert Einstein</td>
+                            <td><span class="status status--inactive">False</span></td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="table-row--alt">
+                            <td>Charles Babbage</td>
+                            <td><span class="status status--inactive">False</span></td>
+                            <td><span class="status status--inactive">cell</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                            <path d="M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32H96z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="admin-form__actions justify-end">
+                    <button type="button" class="button button--primary">
+                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                            <path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/>
+                        </svg>
+                        Add
+                    </button>
+                </div>
+            </div>
+
+            <!-- Added Add Answer form section -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Add Answer</h2>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="form-group">
+                        <label for="answer-description" class="form-label">Description</label>
+                        <input type="text" id="answer-description" class="form-input" placeholder="Enter your email">
+                    </div>
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label class="form-label">Is Correct?</label>
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="answer-correct">
+                                <label for="answer-correct">Active</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Status</label>
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="answer-status">
+                                <label for="answer-status">Active</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="admin-form__actions justify-end">
+                        <button type="reset" class="button">
+                            <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
+                                <path d="M125.7 160H176c17.7 0 32 14.3 32 32s-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32s32 14.3 32 32v51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"/>
+                            </svg>
+                            Cancel
+                        </button>
+                        <button type="submit" class="button button--primary">
+                            <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V173.3c0-17-6.7-33.3-18.7-45.3L352 50.7C340 38.7 323.7 32 306.7 32H64zm0 96c0-17.7 14.3-32 32-32H288c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V128zM224 288a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/>
+                            </svg>
+                            Save
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer"></footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

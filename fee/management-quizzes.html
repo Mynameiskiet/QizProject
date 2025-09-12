@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Management - Quiz App</title>
+    <!-- Import CSS Files -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pages/admin.css">
+</head>
+<body class="page-admin">
+    <!-- ==================== HEADER ==================== -->
+    <header class="header"></header>
+
+    <div class="admin-layout">
+        <!-- ==================== SIDEBAR ==================== -->
+           <aside class="admin-sidebar"></aside>
+
+        <!-- ==================== MAIN CONTENT ==================== -->
+        <main class="admin-content">
+            <!-- Search Form -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h1 class="admin-card__title">Quiz Management</h1>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="search-name" class="form-label">Name</label>
+                            <input type="text" id="search-name" class="form-input" placeholder="Enter quiz title to search">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Status</label>
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="search-status">
+                                <label for="search-status">Active</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="admin-form__actions">
+                         <button type="button" class="button button--primary">
+                            <!-- Added plus icon for Create button -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3.75C12 2.92031 11.3297 2.25 10.5 2.25C9.67031 2.25 9 2.92031 9 3.75L9 10.5L2.25 10.5C1.42031 10.5 0.75 11.1703 0.75 12C0.75 12.8297 1.42031 13.5 2.25 13.5L9 13.5L9 20.25C9 21.0797 9.67031 21.75 10.5 21.75C11.3297 21.75 12 21.0797 12 20.25L12 13.5L18.75 13.5C19.5797 13.5 20.25 12.8297 20.25 12C20.25 11.1703 19.5797 10.5 18.75 10.5L12 10.5L12 3.75Z"/>
+                            </svg>
+                            Create
+                        </button>
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="reset" class="button">
+                                <!-- Added rotate-left icon for Clear button -->
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M4 12a8 8 0 018-8V2.5L14.5 5 12 7.5V6a6 6 0 100 12 6 6 0 006-6h2a8 8 0 01-16 0z"/>
+                                </svg>
+                                Clear
+                            </button>
+                            <button type="submit" class="button button--primary">
+                                <!-- Added magnifying glass icon for Search button -->
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                </svg>
+                                Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Quiz List -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Quiz List</h2>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <!-- Updated table headers to match design -->
+                            <th>Header</th>
+                            <th>Description</th>
+                            <th>Duration</th>
+                            <th>Questions</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Added quiz data with thumbnails matching the design -->
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <img src="./assets/images/quiz-1.png" alt="Quiz thumbnail" style="width: 40px; height: 40px; border-radius: 4px; object-fit: cover;">
+                                    <span>Capitals of Country</span>
+                                </div>
+                            </td>
+                            <td>Test your knowledge of country capitals</td>
+                            <td>15m</td>
+                            <td>7</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <img src="./assets/images/quiz-2.png" alt="Quiz thumbnail" style="width: 40px; height: 40px; border-radius: 4px; object-fit: cover;">
+                                    <span>Inventors and Inventions</span>
+                                </div>
+                            </td>
+                            <td>Test your knowledge of inventors and their inventions</td>
+                            <td>20m</td>
+                            <td>10</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <img src="./assets/images/quiz-3.png" alt="Quiz thumbnail" style="width: 40px; height: 40px; border-radius: 4px; object-fit: cover;">
+                                    <span>Countries of the World</span>
+                                </div>
+                            </td>
+                            <td>Test your knowledge of countries</td>
+                            <td>15m</td>
+                            <td>10</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                 <div class="pagination">
+                    <!-- Updated pagination to match design -->
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <span>Items per page:</span>
+                        <select class="form-select" style="width: 80px;">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+                    
+                     <div class="pagination__controls">
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6 1.41-1.41z"/>
+                                <path d="M6 6h2v12H6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">1</button>
+                        <button class="icon-button">2</button>
+                        <button class="icon-button">3</button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6-1.41 1.41z"/>
+                                <path d="M16 6v12h2V6h-2z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <span>1-10 of 32</span>
+                </div>
+            </div>
+
+            <!-- Add Quiz Form -->
+             <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Add Quiz</h2>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="add-title" class="form-label">Title</label>
+                            <input type="text" id="add-title" class="form-input" placeholder="Enter quiz title">
+                        </div>
+                        <div class="form-group">
+                           <!-- Fixed description field -->
+                           <label for="add-description" class="form-label">Description</label>
+                           <input type="text" id="add-description" class="form-input" placeholder="Enter your email">
+                        </div>
+                    </div>
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="add-duration" class="form-label">Duration</label>
+                            <input type="text" id="add-duration" class="form-input" placeholder="Enter quiz duration">
+                        </div>
+                        <div class="form-group">
+                           <label for="add-thumbnail" class="form-label">Thumbnail URL</label>
+                           <input type="text" id="add-thumbnail" class="form-input" placeholder="Enter quiz thumbnail URL">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Status</label>
+                         <div class="form-checkbox">
+                            <input type="checkbox" id="add-status">
+                            <label for="add-status">Active</label>
+                        </div>
+                    </div>
+                    <!-- Added Show Questions button -->
+                    <div class="admin-form__actions">
+                        <button type="button" class="button button--primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3.75C12 2.92031 11.3297 2.25 10.5 2.25C9.67031 2.25 9 2.92031 9 3.75L9 10.5L2.25 10.5C1.42031 10.5 0.75 11.1703 0.75 12C0.75 12.8297 1.42031 13.5 2.25 13.5L9 13.5L9 20.25C9 21.0797 9.67031 21.75 10.5 21.75C11.3297 21.75 12 21.0797 12 20.25L12 13.5L18.75 13.5C19.5797 13.5 20.25 12.8297 20.25 12C20.25 11.1703 19.5797 10.5 18.75 10.5L12 10.5L12 3.75Z"/>
+                            </svg>
+                            Show Questions
+                        </button>
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="reset" class="button">Cancel</button>
+                            <button type="submit" class="button button--primary">Save</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Added Question List section -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Question List</h2>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Content</th>
+                            <th>Type</th>
+                            <th>Answers</th>
+                            <th>Order</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Who is the inventor of the airplane?</td>
+                            <td>MultipleChoice</td>
+                            <td>4</td>
+                            <td>1</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Who is the inventor of the World Wide Web?</td>
+                            <td>MultipleChoice</td>
+                            <td>4</td>
+                            <td>2</td>
+                            <td><span class="status status--active">Yes</span></td>
+                            <td>
+                                <div class="admin-table__actions">
+                                    <button class="icon-button icon-button--danger">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="text-align: right; margin-top: 16px;">
+                    <button class="button button--primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3.75C12 2.92031 11.3297 2.25 10.5 2.25C9.67031 2.25 9 2.92031 9 3.75L9 10.5L2.25 10.5C1.42031 10.5 0.75 11.1703 0.75 12C0.75 12.8297 1.42031 13.5 2.25 13.5L9 13.5L9 20.25C9 21.0797 9.67031 21.75 10.5 21.75C11.3297 21.75 12 21.0797 12 20.25L12 13.5L18.75 13.5C19.5797 13.5 20.25 12.8297 20.25 12C20.25 11.1703 19.5797 10.5 18.75 10.5L12 10.5L12 3.75Z"/>
+                        </svg>
+                        Add
+                    </button>
+                </div>
+            </div>
+
+            <!-- Added Add Quiz section -->
+            <div class="admin-card">
+                <div class="admin-card__header">
+                    <h2 class="admin-card__title">Add Quiz</h2>
+                </div>
+                <form action="#" class="admin-form">
+                    <div class="admin-form__row">
+                        <div class="form-group">
+                            <label for="question-type" class="form-label">Question</label>
+                            <select id="question-type" class="form-select">
+                                <option value="">Select Question Type</option>
+                                <option value="multiple">Multiple Choice</option>
+                                <option value="single">Single Choice</option>
+                                <option value="text">Text Answer</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="question-order" class="form-label">Order</label>
+                            <input type="number" id="question-order" class="form-input" placeholder="Enter order of question in quiz">
+                        </div>
+                    </div>
+                    <div class="admin-form__actions justify-end">
+                        <button type="reset" class="button">Cancel</button>
+                        <button type="submit" class="button button--primary">Save</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer"></footer>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
