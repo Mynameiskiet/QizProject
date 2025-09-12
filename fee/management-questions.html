@@ -13,69 +13,11 @@
 </head>
 <body class="page-admin">
     <!-- Header -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="home.html" class="nav__logo">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-            </a>
-            <ul class="nav__menu">
-                <li><a href="home.html" class="nav__link">Home</a></li>
-                <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
-                <li><a href="management-users.html" class="nav__link active">Management</a></li>
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="contact.html" class="nav__link">Contact</a></li>
-            </ul>
-            <div class="nav__actions">
-                <div class="nav__user" id="user-view">
-                    <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
-                </div>
-            </div>
-        </nav>
-    </header>
+   <header class="header"></header>
 
     <div class="admin-layout">
         <!-- Sidebar -->
-        <aside class="admin-sidebar">
-            <h2 class="admin-sidebar__title">Menu</h2>
-            <ul class="admin-sidebar__menu">
-                <li>
-                    <a href="management-quizzes.html" class="admin-sidebar__link">
-                        <!-- Added quiz management icon -->
-                        <svg width="16" height="16" viewBox="0 0 512 512" fill="currentColor">
-                            <path d="M40 48C26.7 48 16 58.7 16 72v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V72c0-13.3-10.7-24-24-24H40zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zM16 232v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V232c0-13.3-10.7-24-24-24H40c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V392c0-13.3-10.7-24-24-24H40z"/>
-                        </svg>
-                        <span>Quiz Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-questions.html" class="admin-sidebar__link active">
-                        <!-- Added question management icon -->
-                        <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
-                            <path d="M80 160c0-35.3 28.7-64 64-64h32c35.3 0 64 28.7 64 64v3.6c0 21.8-11.1 42.1-29.4 53.8l-42.2 27.1c-25.2 16.2-40.4 44.1-40.4 74V320c0 17.7 14.3 32 32 32s32-14.3 32-32v-1.4c0-8.2 4.2-15.8 11-20.2l42.2-27.1c36.6-23.6 58.8-64.1 58.8-107.7V160c0-70.7-57.3-128-128-128H144C73.3 32 16 89.3 16 160c0 17.7 14.3 32 32 32s32-14.3 32-32zm80 320a40 40 0 1 0 0-80 40 40 0 1 0 0 80z"/>
-                        </svg>
-                        <span>Question Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-users.html" class="admin-sidebar__link">
-                        <!-- Added user management icon -->
-                        <svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor">
-                            <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/>
-                        </svg>
-                        <span>User Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-roles.html" class="admin-sidebar__link">
-                        <!-- Added role management icon -->
-                        <svg width="16" height="16" viewBox="0 0 640 512" fill="currentColor">
-                            <path d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zM128 485.3C128 411.7 187.7 352 261.3 352H378.7C452.3 352 512 411.7 512 485.3c0 14.7-11.9 26.7-26.7 26.7H154.7c-14.7 0-26.7-11.9-26.7-26.7z"/>
-                        </svg>
-                        <span>Role Management</span>
-                    </a>
-                </li>
-            </ul>
-        </aside>
+          <aside class="admin-sidebar"></aside>
 
         <!-- Main Content -->
         <main class="admin-content">
@@ -236,26 +178,42 @@
                     </tbody>
                 </table>
                  <div class="pagination">
-                    <select class="form-select" style="width: 150px;">
-                        <option value="10">10</option>
-                    </select>
-                    <span>1-10 of 32</span>
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <span>Items per page:</span>
+                        <select class="form-select" style="width: 80px;">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+                    
                      <div class="pagination__controls">
-                        <!-- Added pagination navigation icons -->
                         <button class="icon-button" disabled>
-                            <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
-                                <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6 1.41-1.41z"/>
+                                <path d="M6 6h2v12H6z"/>
                             </svg>
                         </button>
-                        <button class="pagination__number active">1</button>
-                        <button class="pagination__number">2</button>
-                        <button class="pagination__number">3</button>
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">1</button>
+                        <button class="icon-button">2</button>
+                        <button class="icon-button">3</button>
                         <button class="icon-button">
-                            <svg width="16" height="16" viewBox="0 0 320 512" fill="currentColor">
-                                <path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6-1.41 1.41z"/>
+                                <path d="M16 6v12h2V6h-2z"/>
                             </svg>
                         </button>
                     </div>
+                    <span>1-10 of 32</span>
                 </div>
             </div>
 
@@ -464,13 +422,7 @@
     </div>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="footer__container container">
-            <div class="footer__copy">
-                &copy; May 2024 - ReactJS 19
-            </div>
-        </div>
-    </footer>
+    <footer class="footer"></footer>
     <script src="./assets/js/script.js"></script>
 </body>
 </html>

@@ -20,7 +20,6 @@
   padding: var(--spacing-lg);
   position: sticky;
   top: var(--header-height);
-  /* Added smooth scrolling for sidebar overflow */
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--border-color) transparent;
@@ -65,7 +64,6 @@
   font-weight: var(--font-weight-medium);
   transition: all var(--transition-normal);
   text-decoration: none;
-  /* Removed border-bottom, added better hover states */
   position: relative;
   overflow: hidden;
 }
@@ -116,7 +114,6 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing-lg);
-  /* Added max-width to prevent overly wide content */
   max-width: calc(100vw - 300px - var(--spacing-lg) * 2);
 }
 
@@ -125,7 +122,6 @@
   border: 1px solid var(--border-color);
   border-radius: var(--border-radius-xl);
   box-shadow: var(--shadow-sm);
-  /* Added smooth transitions */
   transition: box-shadow var(--transition-normal);
   overflow: hidden;
 }
@@ -158,7 +154,6 @@
   gap: var(--spacing-lg);
 }
 
-/* Added fieldset styling for better form organization */
 .admin-form__fieldset {
   border: none;
   padding: 0;
@@ -175,7 +170,6 @@
   align-items: start;
 }
 
-/* Single column layout for specific cases */
 .admin-form__row--single {
   grid-template-columns: 1fr;
 }
@@ -194,7 +188,6 @@
   margin-bottom: var(--spacing-xs);
 }
 
-/* Enhanced form inputs with better focus states */
 .form-input,
 .form-select,
 .form-textarea {
@@ -231,7 +224,6 @@
   font-family: var(--font-family-primary);
 }
 
-/* Enhanced checkbox and radio styling */
 .form-checkbox,
 .form-radio {
   display: flex;
@@ -263,7 +255,6 @@
   color: var(--dark-color);
 }
 
-/* Added form error styling */
 .form-error {
   color: var(--danger-color);
   font-size: var(--font-size-sm);
@@ -303,7 +294,6 @@
 }
 
 /* ==================== TABLE ==================== */
-/* Added table container for responsive scrolling */
 .table-container {
   overflow-x: auto;
   border-radius: var(--border-radius-lg);
@@ -332,7 +322,6 @@
   font-size: var(--font-size-xs);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  /* Added sortable column styling */
   position: relative;
   cursor: pointer;
   user-select: none;
@@ -380,7 +369,6 @@
   border-bottom: none;
 }
 
-/* Enhanced status styling */
 .status {
   display: inline-flex;
   align-items: center;
@@ -447,7 +435,6 @@
   align-items: center;
 }
 
-/* Enhanced pagination button styling */
 .pagination__controls .icon-button {
   min-width: 36px;
   height: 36px;
@@ -481,7 +468,6 @@
 }
 
 /* ==================== RESPONSIVE DESIGN ==================== */
-/* Added responsive breakpoints */
 @media (max-width: 1200px) {
   .admin-layout {
     flex-direction: column;
@@ -533,7 +519,6 @@
 }
 
 /* ==================== LOADING STATES ==================== */
-/* Added loading and skeleton states */
 .admin-table--loading {
   opacity: 0.6;
   pointer-events: none;

@@ -8,7 +8,6 @@
     width: 100%;
 }
 
-/* This class is for admin pages to push footer down */
 body.page-admin .footer {
     position: static;
 }

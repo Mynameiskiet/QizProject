@@ -13,77 +13,11 @@
 </head>
 <body class="page-admin">
     <!-- ==================== HEADER ==================== -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="home.html" class="nav__logo">
-                <img src="./assets/images/logo.png" alt="Quiz App Logo"> Quizzes
-            </a>
-            <ul class="nav__menu">
-                <li><a href="home.html" class="nav__link">Home</a></li>
-                <li><a href="quizzes.html" class="nav__link">Quizzes</a></li>
-                <li><a href="management-users.html" class="nav__link active">Management</a></li>
-                <li><a href="about.html" class="nav__link">About</a></li>
-                <li><a href="contact.html" class="nav__link">Contact</a></li>
-            </ul>
-            <div class="nav__actions">
-                <div class="nav__user" id="user-view">
-                    <img src="./assets/images/avatar.png" alt="User avatar" class="nav__user-avatar">
-                    <!-- Added profile menu dropdown like user management -->
-                    <div class="profile-menu">
-                        <ul>
-                            <li class="profile-menu__user-info"><strong>Cong Dinh</strong></li>
-                            <li><a href="#">Change Password</a></li>
-                            <li><a href="#">Logout</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+    <header class="header"></header>
 
     <div class="admin-layout">
         <!-- ==================== SIDEBAR ==================== -->
-        <aside class="admin-sidebar">
-            <h2 class="admin-sidebar__title">Menu</h2>
-            <ul class="admin-sidebar__menu">
-                 <li>
-                    <a href="management-quizzes.html" class="admin-sidebar__link active">
-                        <!-- Added quiz management icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        <span>Quiz Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-questions.html" class="admin-sidebar__link">
-                        <!-- Added question management icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        <span>Question Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-users.html" class="admin-sidebar__link">
-                         <!-- Added user management icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
-                        </svg>
-                        <span>User Management</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="management-roles.html" class="admin-sidebar__link">
-                         <!-- Added role management icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                        </svg>
-                        <span>Role Management</span>
-                    </a>
-                </li>
-            </ul>
-        </aside>
+           <aside class="admin-sidebar"></aside>
 
         <!-- ==================== MAIN CONTENT ==================== -->
         <main class="admin-content">
@@ -242,7 +176,7 @@
                             <option value="20">20</option>
                         </select>
                     </div>
-                    <span>1-10 of 32</span>
+                    
                      <div class="pagination__controls">
                         <button class="icon-button" disabled>
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -270,6 +204,7 @@
                             </svg>
                         </button>
                     </div>
+                    <span>1-10 of 32</span>
                 </div>
             </div>
 
@@ -415,40 +350,7 @@
     </div>
     
     <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-        <div class="footer__container container">
-            <!-- Added complete footer content -->
-            <div class="footer__content">
-                <div class="footer__brand">
-                    <div class="footer__logo">
-                        <img src="./assets/images/logo.png" alt="Quizzes Logo">
-                        <span>Quizzes</span>
-                    </div>
-                    <p class="footer__description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                    </p>
-                </div>
-                <div class="footer__menu">
-                    <h3>Menu</h3>
-                    <ul>
-                        <li><a href="home.html">Home</a></li>
-                        <li><a href="quizzes.html">Quizzes</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer__contact">
-                    <h3>Contact</h3>
-                    <p>congdinh2021@gmail.com</p>
-                    <p>+84 944 551 356</p>
-                    <p>123 Xuan Dinh, Bac Tu Liem, Ha Noi, Viet Nam</p>
-                </div>
-            </div>
-            <div class="footer__copy">
-                &copy; May 2024 - ReactJS 19
-            </div>
-        </div>
-    </footer>
-    <script src="./assets/js/script.js"></script>
+    <footer class="footer"></footer>
+    <script src="./assets/js/main.js"></script>
 </body>
 </html>

@@ -1,10 +1,7 @@
-/* Styles for Home, Quizzes, About, Contact pages */
-
-/* Ensure body has enough height for footer */
 body {
   position: relative;
   min-height: 100vh;
-  padding-bottom: 300px; /* Match footer height */
+  padding-bottom: 300px; 
 }
 
 /* ==================== INTRO / HERO ==================== */
@@ -125,7 +122,6 @@ body {
 .take-quiz__button {
   border-radius: 0;
 }
-/* Remove gray background on quizzes page */
 .page-quizzes #quizzes {
   background-color: transparent;
 }
@@ -266,7 +262,6 @@ align-items: flex-start;
   display: inline-block;
   margin-right: 8px;
 }
-/* Added footer contact item styling with icons */
 .footer__contact-item {
   display: flex;
   align-items: center;

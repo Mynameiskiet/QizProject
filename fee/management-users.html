@@ -191,34 +191,44 @@
                         </tbody>
                     </table>
                 </div>
-                <!-- Improved pagination with proper ARIA labels -->
-                <nav class="pagination" role="navigation" aria-label="Users table pagination">
-                    <div class="pagination__info">
-                        <label for="items-per-page">Items per page:</label>
-                        <select id="items-per-page" class="form-select" aria-label="Select items per page">
+                 <div class="pagination">
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <span>Items per page:</span>
+                        <select class="form-select" style="width: 80px;">
                             <option value="10">10</option>
                             <option value="20">20</option>
-                            <option value="50">50</option>
                         </select>
                     </div>
-                    <div class="pagination__controls" role="group" aria-label="Pagination controls">
-                        <button class="icon-button" disabled aria-label="Go to first page" title="First page">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M11 17l-5-5 5-5v10z"/>
+                    
+                     <div class="pagination__controls">
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6 1.41-1.41z"/>
+                                <path d="M6 6h2v12H6z"/>
                             </svg>
                         </button>
-                        <button class="icon-button" aria-label="Go to page 1" aria-current="page">1</button>
-                        <button class="icon-button" aria-label="Go to page 2">2</button>
-                        <button class="icon-button" aria-label="Go to page 3">3</button>
-                        <button class="icon-button" aria-label="Go to next page" title="Next page">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M13 7l5 5-5 5V7z"/>
+                        <button class="icon-button" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">1</button>
+                        <button class="icon-button">2</button>
+                        <button class="icon-button">3</button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                            </svg>
+                        </button>
+                        <button class="icon-button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6-1.41 1.41z"/>
+                                <path d="M16 6v12h2V6h-2z"/>
                             </svg>
                         </button>
                     </div>
-                 <span class="pagination__status" aria-live="polite">1-10 of 32</span>
-
-                </nav>
+                    <span>1-10 of 32</span>
+                </div>
             </section>
 
             <!-- Add User Form -->

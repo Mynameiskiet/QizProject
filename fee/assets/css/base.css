@@ -6,7 +6,6 @@
   --header-height: 4.5rem;
 
   /*========== Colors ==========*/
-  /* Enhanced color system with semantic naming and additional shades */
   --primary-color: #38b6ff;
   --primary-color-hover: #009cff;
   --primary-color-light: #e3f2fd;
@@ -38,14 +37,12 @@
   --border-color-light: #e9ecef;
   --border-color-dark: #adb5bd;
 
-  /* Legacy colors for backward compatibility */
   --primary-color-alt: var(--primary-color-hover);
   --white-color: var(--body-color);
   --red-color: var(--danger-color);
   --bg-light-gray: var(--background-light);
 
   /*========== Typography ==========*/
-  /* Added typography scale and line heights */
   --font-family-primary: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-size-xs: 0.75rem;
   --font-size-sm: 0.875rem;
@@ -66,7 +63,6 @@
   --font-weight-bold: 700;
 
   /*========== Spacing ==========*/
-  /* Added consistent spacing scale */
   --spacing-xs: 0.25rem;
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
@@ -76,7 +72,6 @@
   --spacing-3xl: 4rem;
 
   /*========== Border Radius ==========*/
-  /* Added border radius scale */
   --border-radius-sm: 0.25rem;
   --border-radius-md: 0.5rem;
   --border-radius-lg: 0.75rem;
@@ -84,14 +79,12 @@
   --border-radius-full: 9999px;
 
   /*========== Shadows ==========*/
-  /* Added shadow system */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 
   /*========== Transitions ==========*/
-  /* Added transition presets */
   --transition-fast: 0.15s ease-in-out;
   --transition-normal: 0.3s ease-in-out;
   --transition-slow: 0.5s ease-in-out;
@@ -111,7 +104,6 @@
 
 html {
   scroll-behavior: smooth;
-  /* Improved font rendering */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -123,11 +115,9 @@ body {
   font-weight: var(--font-weight-normal);
   background-color: var(--body-color);
   color: var(--text-color);
-  /* Prevent horizontal scroll */
   overflow-x: hidden;
 }
 
-/* Improved heading hierarchy */
 h1,
 h2,
 h3,
@@ -200,14 +190,12 @@ button {
   cursor: pointer;
 }
 
-/* Added focus styles for accessibility */
 :focus-visible {
   outline: 2px solid var(--primary-color);
   outline-offset: 2px;
 }
 
 /* ==================== ACCESSIBILITY ==================== */
-/* Added screen reader only class */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -220,7 +208,6 @@ button {
   border: 0;
 }
 
-/* Added required field indicator */
 .required {
   color: var(--danger-color);
   font-weight: var(--font-weight-medium);
@@ -248,7 +235,6 @@ button {
   
 }
 
-/* Added utility classes */
 .text-center {
   text-align: center;
 }

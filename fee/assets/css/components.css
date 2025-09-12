@@ -13,7 +13,6 @@
   cursor: pointer;
   transition: all var(--transition-normal);
   text-decoration: none;
-  /* Added focus and disabled states */
   position: relative;
   overflow: hidden;
 }
@@ -29,7 +28,6 @@
   pointer-events: none;
 }
 
-/* Enhanced button variants with better hover effects */
 .button--primary {
   background-color: var(--primary-color);
   color: var(--body-color);
@@ -68,7 +66,6 @@ border-radius: 4px;
   transform: translateY(-1px);
 }
 
-/* Added more button variants */
 .button--success {
   background-color: var(--success-color);
   color: var(--body-color);
@@ -100,7 +97,6 @@ border-radius: 4px;
   border-color: var(--border-color-dark);
 }
 
-/* Added button sizes */
 .button--sm {
   padding: var(--spacing-xs) var(--spacing-md);
   font-size: var(--font-size-sm);
@@ -111,7 +107,6 @@ border-radius: 4px;
   font-size: var(--font-size-lg);
 }
 
-/* Enhanced icon buttons with better accessibility */
 .icon-button {
   background-color: transparent;
   border: none;
@@ -163,7 +158,6 @@ border-radius: 4px;
   color: var(--primary-color-dark);
 }
 
-/* Added status indicators */
 .status {
   display: inline-flex;
   align-items: center;
@@ -195,7 +189,6 @@ border-radius: 4px;
   color: var(--danger-color);
 }
 
-/* Added loading spinner */
 .button--loading {
   pointer-events: none;
 }
@@ -217,7 +210,6 @@ border-radius: 4px;
   }
 }
 
-/* Added button group */
 .button-group {
   display: inline-flex;
   border-radius: var(--border-radius-lg);
