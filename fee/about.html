@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Quiz App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#38b6ff',
+                        'primary-hover': '#009cff',
+                        'primary-light': '#e3f2fd',
+                    }
+                }
+            }
+        }
+    </script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="about-page" class="bg-gray-50 font-sans">
+    <!-- HEADER PLACEHOLDER -->
+    <header class="header fixed top-0 left-0 w-full bg-white z-50 shadow-md" id="header-placeholder"></header>
+
+    <main>
+        <section class="pt-24 md:pt-32 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-center md:text-left">
+                        <a href="home.html" class="inline-flex items-center gap-2 text-2xl font-bold mb-4">
+                            <img src="./assets/images/logo.png" alt="Quiz App Logo" class="w-10 h-10"> Quizzes
+                        </a>
+                        <p class="text-gray-600 leading-relaxed mb-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        </p>
+                        <div class="space-y-3">
+                            <h3 class="text-xl font-bold">Contact</h3>
+                            <div class="flex items-center gap-3 justify-center md:justify-start">
+                                <svg class="w-5 h-5 text-gray-700" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                                <a href="mailto:kietmynameis@gmail.com" class="text-gray-700 hover:text-primary">kietmynameis@gmail.com</a>
+                            </div>
+                             <div class="flex items-center gap-3 justify-center md:justify-start">
+                                <svg class="w-5 h-5 text-gray-700" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                                <a href="tel:+84944551358" class="text-gray-700 hover:text-primary">+84 944 551 358</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="./assets/images/hero-image.png" alt="Quiz illustration" class="max-w-sm md:max-w-md">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Our Team</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Team Member 1 -->
+                    <div class="text-center bg-white p-8 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="./assets/images/team-1.png" alt="Team Member 1" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover ring-4 ring-primary-light">
+                        <h3 class="text-xl font-bold">John Doe</h3>
+                        <p class="text-gray-500">Front End Developer</p>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div class="text-center bg-white p-8 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="./assets/images/team-2.png" alt="Team Member 2" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover ring-4 ring-primary-light">
+                        <h3 class="text-xl font-bold">Jane Doe</h3>
+                        <p class="text-gray-500">Back End Developer</p>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div class="text-center bg-white p-8 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="./assets/images/team-3.png" alt="Team Member 3" class="w-36 h-36 rounded-full mx-auto mb-4 object-cover ring-4 ring-primary-light">
+                        <h3 class="text-xl font-bold">John Smith</h3>
+                        <p class="text-gray-500">Full Stack Developer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER PLACEHOLDER -->
+    <footer class="footer" id="footer-placeholder"></footer>
+    
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
+
