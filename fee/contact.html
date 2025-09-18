@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Quiz App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#38b6ff',
+                        'primary-hover': '#009cff',
+                        'primary-light': '#e3f2fd',
+                    }
+                }
+            }
+        }
+    </script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="contact-page" class="bg-gray-50 font-sans">
+    <!-- HEADER PLACEHOLDER -->
+    <header class="header fixed top-0 left-0 w-full bg-white z-50 shadow-md" id="header-placeholder"></header>
+
+    <main class="pt-24 md:pt-32">
+        <section class="py-16">
+            <div class="container mx-auto px-4">
+                <h1 class="text-3xl font-bold text-center mb-12">CONTACT US</h1>
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    <!-- Contact Form -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h2 class="text-2xl font-bold mb-2">Feedback</h2>
+                        <p class="text-gray-600 mb-6">Please fill out the form below to send us your feedback.</p>
+                        <form id="contact-form" novalidate>
+                            <div class="mb-4">
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name:</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Enter your name" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email:</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Enter your email" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message:</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" placeholder="Enter your message" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary text-white font-semibold py-3 px-4 rounded-lg hover:bg-primary-hover transition-colors">Send</button>
+                        </form>
+                    </div>
+                    <!-- Contact Info -->
+                    <div class="pt-8">
+                        <h2 class="text-2xl font-bold mb-2">Our Information</h2>
+                        <p class="text-gray-600 mb-8">We are always here to help you.</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-4">
+                                <div class="bg-primary-light p-3 rounded-full">
+                                    <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M3 5.25C2.5875 5.25 2.25 5.5875 2.25 6L2.25 7.03594L10.3359 13.6734C11.3062 14.4703 12.6984 14.4703 13.6688 13.6734L21.75 7.03594L21.75 6C21.75 5.5875 21.4125 5.25 21 5.25L3 5.25ZM2.25 9.94687L2.25 18C2.25 18.4125 2.5875 18.75 3 18.75L21 18.75C21.4125 18.75 21.75 18.4125 21.75 18L21.75 9.94687L15.0938 15.4125C13.2938 16.8891 10.7016 16.8891 8.90625 15.4125L2.25 9.94687ZM0 6C0 4.34531 1.34531 3 3 3L21 3C22.6547 3 24 4.34531 24 6L24 18C24 19.6547 22.6547 21 21 21L3 21C1.34531 21 0 19.6547 0 18L0 6Z"/></svg>
+                                </div>
+                                <a href="mailto:congdinh2021@gmail.com" class="text-gray-700 hover:text-primary">congdinh2021@gmail.com</a>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <div class="bg-primary-light p-3 rounded-full">
+                                     <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M7.72969 1.15418C7.36875 0.282307 6.41719 -0.181756 5.50781 0.066682L1.38281 1.19168C0.567187 1.41668 0 2.15731 0 3.00106C0 14.5979 9.40312 24.0011 21 24.0011C21.8438 24.0011 22.5844 23.4339 22.8094 22.6182L23.9344 18.4932C24.1828 17.5839 23.7188 16.6323 22.8469 16.2714L18.3469 14.3964C17.5828 14.0776 16.6969 14.2979 16.1766 14.9401L14.2828 17.2511C10.9828 15.6901 8.31094 13.0182 6.75 9.71824L9.06094 7.82918C9.70312 7.30418 9.92344 6.42293 9.60469 5.65887L7.72969 1.15418Z"/></svg>
+                                </div>
+                                <a href="tel:+84944551358" class="text-gray-700 hover:text-primary">+84 944 551 358</a>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <div class="bg-primary-light p-3 rounded-full">
+                                    <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 19l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                </div>
+                                <span class="text-gray-700">123 Xuan Dinh, Bac Tu Liem, Ha Noi</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER PLACEHOLDER -->
+    <footer class="footer" id="footer-placeholder"></footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
+

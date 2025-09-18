@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App - Trang chủ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#38b6ff',
+                        'primary-hover': '#009cff',
+                    }
+                }
+            }
+        }
+    </script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body id="home-page" class="bg-white text-gray-800 font-sans">
+    <!-- HEADER PLACEHOLDER -->
+    <header class="header fixed top-0 left-0 w-full bg-white z-50 shadow-md" id="header-placeholder"></header>
+
+    <main>
+        <section class="bg-gray-50 pt-16">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between min-h-[calc(100vh-4rem)]">
+                <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
+                        Welcome to <span class="text-primary">Quiz App</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+                    </p>
+                    <a href="quizzes.html" class="inline-block bg-primary text-white font-semibold px-8 py-3 rounded-lg hover:bg-primary-hover transition-transform transform hover:scale-105 duration-300">
+                        Take a Quiz
+                    </a>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="./assets/images/hero-image.png" alt="Quiz illustration" class="max-w-xs md:max-w-md">
+                </div>
+            </div>
+        </section>
+        <section class="py-16" id="quizzes">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">FEATURED QUIZZES</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Quiz Item 1 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300">
+                        <div class="h-56 overflow-hidden">
+                            <img src="./assets/images/quiz-1.png" alt="Capitals of Country" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-xl font-bold">Capitals of Country</h3>
+                                <span class="text-sm font-medium text-gray-500">15m</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">Test your knowledge of country capitals</p>
+                            <a href="#" class="w-full text-center bg-primary text-white font-semibold py-2 px-4 rounded-lg hover:bg-primary-hover transition-colors">Start</a>
+                        </div>
+                    </div>
+                    <!-- Quiz Item 2 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300">
+                        <div class="h-56 overflow-hidden">
+                            <img src="./assets/images/quiz-2.png" alt="General Knowledge" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-xl font-bold">General Knowledge</h3>
+                                <span class="text-sm font-medium text-gray-500">15m</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">A quiz to test your general knowledge</p>
+                            <a href="#" class="w-full text-center bg-primary text-white font-semibold py-2 px-4 rounded-lg hover:bg-primary-hover transition-colors">Start</a>
+                        </div>
+                    </div>
+                    <!-- Quiz Item 3 -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300">
+                        <div class="h-56 overflow-hidden">
+                             <img src="./assets/images/quiz-3.png" alt="World Geography" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-xl font-bold">World Geography</h3>
+                                <span class="text-sm font-medium text-gray-500">15m</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">How well do you know the world map?</p>
+                            <a href="#" class="w-full text-center bg-primary text-white font-semibold py-2 px-4 rounded-lg hover:bg-primary-hover transition-colors">Start</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- FOOTER PLACEHOLDER -->
+    <footer class="footer" id="footer-placeholder"></footer>
+    
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
+
